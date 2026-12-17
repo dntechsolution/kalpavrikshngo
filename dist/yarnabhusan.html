@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YarnAbhusan | The Weaver & Artisan Brand of Kalpavriksh</title>
+  <meta name="description" content="Where thread becomes adornment, and weaving becomes dignity. YarnAbhusan brings handlooms and handicrafts of Eastern India and the Northeast to buyers with verified provenance and fair terms.">
+  
+  <link rel="icon" type="image/jpeg" href="assets/images/kalpavriksh-logo.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            earth: {
+              dark: '#28301C',
+              moss: '#323D25',
+              gold: '#9A7E3B',
+              sage: '#D2CF9A',
+            },
+            forest: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#9A7E3B',
+              600: '#323D25',
+              700: '#323D25',
+              800: '#323D25',
+              900: '#28301C',
+              950: '#28301C',
+            },
+            brandTeal: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandRust: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandOchre: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#9A7E3B',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandBlue: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandLime: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-earth-sage text-earth-dark antialiased font-sans selection:bg-earth-sage/40 selection:text-earth-dark">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-earth-dark text-earth-sage py-2 sm:py-2.5 px-3 sm:px-6 border-b border-earth-moss">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 sm:gap-4 text-center sm:text-left">
+      <!-- Identity Tag -->
+      <div class="flex items-center justify-center sm:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-earth-gold animate-pulse shrink-0"></span>
+        <span class="font-medium text-[11px] sm:text-xs text-earth-sage tracking-wide">
+          <span class="hidden sm:inline">YarnAbhusan · A Kalpavriksh Social Enterprise Brand</span>
+          <span class="sm:hidden font-semibold">YarnAbhusan · Kalpavriksh Brand</span>
+        </span>
+      </div>
+      <!-- Contact Info -->
+      <div class="flex items-center justify-center gap-2.5 sm:gap-4 text-[11px] sm:text-xs text-earth-sage/90">
+        <a href="mailto:business@kalpavrikshfoundation.org" class="hover:text-white transition-colors flex items-center gap-1.5 text-earth-sage">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span class="hidden xs:inline">business@kalpavrikshfoundation.org</span>
+          <span class="xs:hidden">Email Desk</span>
+        </a>
+        <span class="text-earth-moss select-none">|</span>
+        <a href="https://wa.me/917873112221?text=Hello%20YarnAbhusan" target="_blank" class="hover:text-white transition-colors flex items-center gap-1 text-earth-sage font-semibold">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span>+91 7873 11 2221</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="sticky top-0 z-50 navbar-glass shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-14 w-auto object-contain mix-blend-multiply">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center space-x-1">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition">Home</a>
+          
+          <!-- Brands Dropdown Active -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold text-brandRust-700 bg-brandRust-50 focus:outline-none">
+              <span>Brands</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-brandRust-500"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-80 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="yarnabhusan.html" class="flex items-start gap-3 p-3 rounded-xl bg-brandRust-50/70 border border-brandRust-100 transition">
+                <div class="w-10 h-10 rounded-lg bg-brandRust-500 text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-brandRust-700">YarnAbhusan</div>
+                  <div class="text-xs text-slate-500">Handlooms & handicrafts artisan enterprise.</div>
+                </div>
+              </a>
+              <a href="farmade.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-500 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="apple" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandOchre-600">FarMade</div>
+                  <div class="text-xs text-slate-500">Agri-commodities & village-level value addition.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Core Initiatives Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition focus:outline-none">
+              <span>Core Initiatives</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-earth-moss"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-96 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="waste.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition">
+                <div class="w-10 h-10 rounded-lg bg-brandLime-50 text-brandLime-600 flex items-center justify-center shrink-0 border border-brandLime-100">
+                  <i data-lucide="recycle" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">Waste (4Rs Loop)</div>
+                  <div class="text-xs text-slate-500">Reduce, Reuse, Recycle & Recover.</div>
+                </div>
+              </a>
+              <a href="wash.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandTeal-50 text-brandTeal-500 flex items-center justify-center shrink-0 border border-brandTeal-100">
+                  <i data-lucide="droplets" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">WASH</div>
+                  <div class="text-xs text-slate-500">Water, sanitation & enduring hygiene.</div>
+                </div>
+              </a>
+              <a href="sustainable-livelihood-centres.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">Sustainable Livelihood Centres</div>
+                  <div class="text-xs text-slate-500">Local skills, enterprise & market linkage.</div>
+                </div>
+              </a>
+              <a href="swasthvriksh.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandBlue-50 text-brandBlue-500 flex items-center justify-center shrink-0 border border-brandBlue-100">
+                  <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">SwasthVriksh Clinic</div>
+                  <div class="text-xs text-slate-500">Doorstep care & Swasth Prahari team.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Section anchors -->
+          <a href="#story" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Story</a>
+          <a href="#promise" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Promise</a>
+          <a href="#model" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Model</a>
+          <a href="#audience" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Audience</a>
+          <a href="#funding" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Funding</a>
+          <a href="#impact" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Impact</a>
+          <a href="#trust" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Trust</a>
+          <a href="#contact" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Contact</a>
+        </nav>
+
+        <!-- Right CTA Button -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#contact" class="open-partner-modal inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-earth-dark hover:bg-earth-moss transition shadow-sm">
+            <span>Partner With YarnAbhusan</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <div class="lg:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="p-2.5 rounded-xl text-slate-700 hover:text-brandRust-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brandRust-500 transition">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Pop-Type Mobile Navigation Menu Modal -->
+  <div id="mobile-menu" class="mobile-pop-overlay lg:hidden">
+    <div class="mobile-pop-card flex flex-col max-h-[88vh]">
+      
+      <!-- Pop Card Header -->
+      <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50/70 shrink-0">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-10 w-auto object-contain">
+        </a>
+        <button id="mobile-menu-close" type="button" aria-label="Close menu" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 active:scale-95 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Scrollable Navigation Items -->
+      <div class="flex-1 overflow-y-auto px-5 py-3 space-y-3">
+        
+        <!-- Primary Page Links -->
+        <div class="space-y-1">
+          <a href="index.html" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="home" class="w-4 h-4 text-slate-400"></i>
+            <span>Main Home Portal</span>
+          </a>
+          <a href="yarnabhusan.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-bold text-brandRust-800 bg-brandRust-50/90 border border-brandRust-200/80 transition">
+            <span class="flex items-center gap-3">
+              <i data-lucide="sparkles" class="w-4 h-4 text-brandRust-600"></i>
+              <span>YarnAbhusan Home</span>
+            </span>
+            <span class="text-[10px] uppercase tracking-wider font-extrabold text-brandRust-600 bg-white px-2 py-0.5 rounded-full border border-brandRust-200">Active</span>
+          </a>
+          <a href="#story" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandRust-600 hover:bg-slate-50 transition">
+            <i data-lucide="book-open" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Brand Story</span>
+          </a>
+          <a href="#promise" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandRust-600 hover:bg-slate-50 transition">
+            <i data-lucide="shield" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Promise & Craft Lines</span>
+          </a>
+          <a href="#model" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 hover:text-brandRust-600 hover:bg-slate-50 transition">
+            <i data-lucide="workflow" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>5-Stage Model</span>
+          </a>
+          <a href="#audience" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 hover:text-brandRust-600 hover:bg-slate-50 transition">
+            <i data-lucide="door-open" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Three Doors (Audience)</span>
+          </a>
+          <a href="#funding" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 hover:text-brandRust-600 hover:bg-slate-50 transition">
+            <i data-lucide="wallet" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>CSR Funding Stack</span>
+          </a>
+          <a href="#impact" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 hover:text-brandRust-600 hover:bg-slate-50 transition">
+            <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Reportable Impact</span>
+          </a>
+        </div>
+
+        <!-- Explore Other Verticals -->
+        <div class="pt-2 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3.5 mb-1.5 flex items-center justify-between">
+            <span>Explore Other Verticals</span>
+          </div>
+          <div class="space-y-1">
+            <a href="farmade.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandOchre-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandOchre-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandOchre-700">FarMade (Agri & Fresh Produce)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandOchre-600 transition"></i>
+            </a>
+            <a href="waste.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandLime-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandLime-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandLime-700">Waste (4Rs Circular Loop)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandLime-600 transition"></i>
+            </a>
+            <a href="wash.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandTeal-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandTeal-700">WASH (Water & Sanitation)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandTeal-600 transition"></i>
+            </a>
+            <a href="sustainable-livelihood-centres.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandOchre-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandOchre-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandOchre-700">Sustainable Livelihood Centres</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandOchre-600 transition"></i>
+            </a>
+            <a href="swasthvriksh.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandBlue-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandBlue-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandBlue-700">SwasthVriksh Clinic</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandBlue-600 transition"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pop Card Footer Actions -->
+      <div class="p-4 border-t border-slate-100 bg-slate-50/80 space-y-2.5 shrink-0">
+        <button type="button" class="open-partner-modal w-full py-2.5 rounded-xl font-bold text-sm text-center text-white bg-earth-dark hover:bg-earth-moss active:scale-[0.98] transition shadow flex items-center justify-center gap-2">
+          <span>Partner With YarnAbhusan</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <a href="https://wa.me/917873112221?text=Hello%20YarnAbhusan" target="_blank" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-green-50 text-green-700 hover:bg-green-100 font-semibold border border-green-200 transition">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-green-600"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="tel:+917873112221" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-slate-700 hover:bg-slate-100 font-semibold border border-slate-200 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-500"></i>
+            <span>Call Desk</span>
+          </a>
+        </div>
+
+        <div class="text-center text-[11px] text-slate-400 truncate pt-0.5">
+          business@kalpavrikshfoundation.org
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="relative bg-earth-dark py-16 sm:py-24 border-b border-earth-sage/40 overflow-hidden bg-cover bg-center" style="background-image: url('assets/images/hero-yarnabhusan.jpg');">
+    <!-- Gradient Overlay for Contrast & Brand Tone -->
+    <div class="absolute inset-0 bg-gradient-to-r from-earth-sage/95 via-earth-sage/85 to-earth-sage/75 backdrop-blur-[1px]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 text-earth-dark border border-earth-gold/40 shadow-sm text-xs font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-earth-gold"></span>
+          <span>The Weaver & Artisan Brand of Kalpavriksh</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-earth-dark tracking-tight leading-[1.15]">
+          Every thread has a hand behind it. <br>
+          <span class="font-serif italic text-earth-moss underline decoration-earth-gold/70 decoration-2 underline-offset-4">We make sure that hand is paid, named and remembered.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg text-earth-moss leading-relaxed">
+          YarnAbhusan brings the handlooms and handicrafts of Eastern India and the Northeast to the people who value them, and brings fair, lasting income to the weavers and artisans who make them.
+        </p>
+
+        <p class="mt-2 text-sm font-serif italic text-slate-500">
+          Where thread becomes adornment, and weaving becomes dignity.
+        </p>
+
+        <!-- CTAs -->
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="px-6 py-3 rounded-xl font-bold text-xs text-white bg-earth-dark hover:bg-earth-moss transition shadow-sm">
+            Shop the work / Enquire
+          </a>
+          <a href="#funding" class="px-6 py-3 rounded-xl font-bold text-xs text-forest-900 bg-white hover:bg-slate-50 border border-slate-300 transition shadow-sm">
+            Partner with us (CSR)
+          </a>
+          <a href="#audience" class="px-6 py-3 rounded-xl font-bold text-xs text-brandRust-700 bg-brandRust-50 hover:bg-brandRust-100 border border-brandRust-200 transition">
+            Join as an artisan / cluster
+          </a>
+        </div>
+
+        <!-- 4 Badges -->
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 pt-8 border-t border-slate-200">
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandRust-600 block">Fair Income</span>
+            <span class="text-[10px] text-slate-500">Transparent Pricing</span>
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandRust-600 block">Traceable</span>
+            <span class="text-[10px] text-slate-500">Cluster & Maker Provenance</span>
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandRust-600 block">Community Owned</span>
+            <span class="text-[10px] text-slate-500">SHGs & Cooperatives</span>
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandRust-600 block">Market Ready</span>
+            <span class="text-[10px] text-slate-500">Quality & Contemporary Design</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Brand Story -->
+  <section id="story" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Brand Story</span>
+          <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Yarn Turned Into Adornment</h2>
+          <p class="text-sm text-slate-600 mt-4 leading-relaxed">
+            A brand that promotes, packages and sells the work of weavers and artisans under fair terms, with full provenance and with the maker at the centre of the story.
+          </p>
+
+          <div class="mt-6 p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <h4 class="text-xs font-bold text-forest-900 uppercase tracking-wider">Why It Exists</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              India has one of the world's largest reservoirs of handloom and handicraft skill, and one of the most exploited. A weaver who spends weeks on a Sambalpuri ikat sari often sees only a fraction of its final price. Middlemen capture the margin, fast fashion floods the market with imitations, and younger generations leave the loom after watching too much skill earn too little. Extraordinary crafts are not dying for lack of demand. They are dying for lack of a fair, direct and dignified bridge between artisans and the market.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-4">
+          <div class="h-64 rounded-2xl overflow-hidden shadow-sm border border-slate-200 relative">
+            <img src="assets/images/hero-yarnabhusan.jpg" alt="Artisan Weaver at Handloom" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            <span class="absolute bottom-3 left-4 text-xs font-semibold text-white">Master Weaver at Pit Loom · Sambalpuri Ikat</span>
+          </div>
+          <div class="p-5 rounded-2xl bg-brandRust-50/60 border border-brandRust-200">
+            <span class="font-bold text-brandRust-700 text-sm">Yarn</span>
+            <p class="text-xs text-slate-700 mt-1">is the thread, the loom and the patient craft of making something from a single strand.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-earth-sage/45 border border-earth-gold/40">
+            <span class="font-bold text-earth-dark text-sm">Abhusan</span>
+            <p class="text-xs text-slate-700 mt-1">means adornment or ornament: that which makes beautiful.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-forest-900 text-white">
+            <h4 class="font-serif italic text-base text-earth-sage">"YarnAbhusan is the meeting of the two:"</h4>
+            <p class="text-xs text-slate-200 mt-2 leading-relaxed">
+              Yarn turned into adornment for the buyer, and weaving turned into dignity for the maker. The brand carries one belief: a handmade object should honour two people equally — the one who buys it and the one who made it.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Promise & Indicative Product Lines -->
+  <section id="promise" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Promise</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">What YarnAbhusan Is</h2>
+        <p class="text-earth-moss text-sm mt-3 leading-relaxed">
+          YarnAbhusan does not treat artisans as anonymous suppliers. Every product carries its origin: the craft, the cluster and wherever possible the maker. The brand invests in design, quality and storytelling so the work commands the price it deserves, and a fair share returns to the hands that made it.
+        </p>
+        <div class="mt-4 inline-block p-3 rounded-xl bg-white border border-slate-200 text-xs text-slate-700">
+          <strong>Social enterprise:</strong> Built deliberately as a social enterprise, not a charity and not a pure commercial label. Commerce funds the mission; the mission gives the commerce meaning.
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-forest-900 mb-6 flex items-center gap-2">
+          <i data-lucide="palette" class="w-5 h-5 text-brandRust-500"></i>
+          Indicative Regional Craft Lines
+        </h3>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Sambalpuri & Bomkai Ikat
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Kotpad Natural-Dye Weaves
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Tussar Silk
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Berhampuri & Habaspuri
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Pipili Applique
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Dhokra Metal Craft
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Pattachitra Heritage Painting
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Terracotta & Tribal Crafts
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Eri & Muga Silk (Assam & NE)
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Cane & Bamboo Crafts
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Tribal Bead & Adornments
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Grass & Fiber Accessories
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5-Stage Model -->
+  <section id="model" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Model</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">How The Brand Works</h2>
+        <p class="text-earth-moss text-sm mt-3">The brand is designed as a social enterprise: commerce carries the mission, and the mission gives the commerce meaning.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+        
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandRust-500 text-white font-bold text-xs flex items-center justify-center mb-3">1</div>
+          <h4 class="font-bold text-sm text-forest-900">Direct From Cluster</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Source directly from weaver and artisan clusters, SHGs and producer groups, reducing layers that erode maker income.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandRust-500 text-white font-bold text-xs flex items-center justify-center mb-3">2</div>
+          <h4 class="font-bold text-sm text-forest-900">Fair, Transparent Terms</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Pay fairly and on time, with transparent pricing logic artisans can understand, negotiate, and rely upon.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandRust-500 text-white font-bold text-xs flex items-center justify-center mb-3">3</div>
+          <h4 class="font-bold text-sm text-forest-900">Design & Quality</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Invest in finishing, quality control and contemporary product lines so handmade work wins purely on merit.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandRust-500 text-white font-bold text-xs flex items-center justify-center mb-3">4</div>
+          <h4 class="font-bold text-sm text-forest-900">Story & Provenance</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Carry craft, place and maker stories so every product becomes a personal relationship, not an anonymous commodity.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandRust-500 text-white font-bold text-xs flex items-center justify-center mb-3">5</div>
+          <h4 class="font-bold text-sm text-forest-900">Skill That Survives</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Help clusters upskill, retain younger generation artisans and protect heirloom techniques at risk of disappearing.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Audience: Three Doors -->
+  <section id="audience" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Audience</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Three Doors Into The Brand</h2>
+        <p class="text-earth-moss text-sm mt-3">Designed for buyers, producers and funding partners at the same time.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-brandRust-50 text-brandRust-500 flex items-center justify-center mb-4">
+            <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">For Buyers</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Wear authentic handmade textiles and crafts with verified provenance: pieces that carry heritage and meaning, not a factory label.
+          </p>
+        </div>
+
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-earth-sage/45 text-earth-dark border border-earth-gold/30 flex items-center justify-center mb-4">
+            <i data-lucide="sparkle" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">For Artisans & Weavers</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Get fair price, timely payment, design support, wider market access and a brand that puts your name on what you make.
+          </p>
+        </div>
+
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-earth-sage/45 text-earth-dark border border-earth-gold/30 flex items-center justify-center mb-4">
+            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">For CSR & Donors</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Fund durable artisan livelihoods through market access, skill and enterprise, not one-time handouts.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CSR & Donor Funding Stack -->
+  <section id="funding" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">CSR Deployment</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Where Your Funding Goes</h2>
+        <p class="text-earth-moss text-sm mt-3">Funding builds the bridge. The market keeps it moving.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mb-10">
+        
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandRust-600 uppercase">Stack 01</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Cluster Mobilisation</div>
+          <div class="text-xs text-slate-500 mt-1">Artisans organised into bargaining and owning SHG groups.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandRust-600 uppercase">Stack 02</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Design & Skilling</div>
+          <div class="text-xs text-slate-500 mt-1">Higher-value work that commands a market premium.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandRust-600 uppercase">Stack 03</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Branding & Packaging</div>
+          <div class="text-xs text-slate-500 mt-1">Access to modern retail markets that pay what craft is worth.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandRust-600 uppercase">Stack 04</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Working Capital</div>
+          <div class="text-xs text-slate-500 mt-1">Seed capital for self-sustaining producer enterprises.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandRust-600 uppercase">Stack 05</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Impact Verification</div>
+          <div class="text-xs text-slate-500 mt-1">An auditable, defensible livelihood-impact report.</div>
+        </div>
+
+      </div>
+
+      <!-- Self Reliance Multiplier Box -->
+      <div class="p-6 rounded-2xl bg-earth-sage/45 border border-earth-gold/40 text-center max-w-3xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-earth-dark">The Self-Reliance Multiplier</span>
+        <p class="text-xs text-earth-moss mt-1 leading-relaxed">
+          Unlike a donation that is spent once, YarnAbhusan builds a market bridge that keeps generating artisan income long after the grant closes. Funding launches the enterprise, and the market sustains it.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Impact & SDG Alignment -->
+  <section id="impact" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Impact Verification</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">What Partners Can See And Report</h2>
+        <p class="text-earth-moss text-sm mt-3">Every partnership is designed around reportable livelihood outcomes.</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 mb-12">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Artisan Reach</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Artisans & Weavers Earning</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Tracked per active cluster</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Income Uplift</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Average Increase in Income</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Measured vs baseline</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Institutions Formed</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">SHGs & Producer Groups</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Legally governed collectives</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Heritage Preservation</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Younger Artisans Retained</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Generational continuity</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Craft Revival</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Crafts & Clusters Sustained</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Endangered techniques saved</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Revenue Traceability</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Revenue Routed to Makers</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Digital payment proof</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Market Footprint</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Products Sold with Origin</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Verified provenance cards</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Enterprise Status</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Functioning Enterprises</div>
+          <div class="text-[11px] text-brandRust-600 mt-1">Self-run village units</div>
+        </div>
+      </div>
+
+      <!-- SDG Mapping -->
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold text-slate-400 uppercase">SDG Alignment</span>
+          <div class="text-sm font-bold text-forest-900 mt-0.5">Primary: SDG 8 (Decent Work) | Core: SDG 5 (Gender Equality), SDG 1 (No Poverty)</div>
+          <div class="text-xs text-slate-500">Cross-cutting: SDG 12, SDG 10, SDG 11</div>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-8 h-8 rounded-lg bg-rose-700 text-white font-bold flex items-center justify-center text-xs">8</span>
+          <span class="w-8 h-8 rounded-lg bg-orange-600 text-white font-bold flex items-center justify-center text-xs">5</span>
+          <span class="w-8 h-8 rounded-lg bg-red-600 text-white font-bold flex items-center justify-center text-xs">1</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Trust: Why Kalpavriksh / YarnAbhusan -->
+  <section id="trust" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Trust</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Why Kalpavriksh / YarnAbhusan</h2>
+        <p class="text-earth-moss text-sm mt-3">The delivery model is built for accountability, regional depth and proof, not just promotion.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Maker at the Centre</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Fair terms and provenance are not marketing claims; they are tracked and reportable.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Full-Loop Delivery</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Kalpavriksh mobilises and trains artisans, YarnAbhusan handles design, brand and market, and Kalpavriksh Exim structures and reports the project.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Rooted in Craft Geographies</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Deep presence across Odisha, Chhattisgarh, Jharkhand, Bihar and Seven Sister states — the heartland of these traditions.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Built to Last</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            The model targets artisan self-reliance, not perpetual dependence.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Get Involved -->
+  <section id="contact" class="py-20 bg-earth-sage">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-earth-dark text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden border border-earth-moss">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-earth-gold">Get Involved</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            Heritage, worn with a clear conscience. Livelihood, built to last.
+          </h2>
+          <p class="mt-4 text-sm text-earth-sage/90 leading-relaxed">
+            Buy a piece and wear a story. Fund a cluster and build a future. Join as an artisan and be named for your craft. With YarnAbhusan, every thread leads back to a fairer hand.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+            <a href="mailto:business@kalpavrikshfoundation.org?subject=YarnAbhusan%20Partnership" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-dark bg-earth-sage hover:bg-white transition flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-earth-gold"></i>
+              <span>business@kalpavrikshfoundation.org</span>
+            </a>
+            <a href="https://wa.me/917873112221?text=Hello%20Kalpavriksh,%20I%20am%20interested%20in%20YarnAbhusan" target="_blank" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-sage bg-earth-moss hover:bg-earth-gold hover:text-white border border-earth-gold/40 transition flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-earth-sage"></i>
+              <span>+91 7873 11 2221 (WhatsApp)</span>
+            </a>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-earth-moss text-xs text-earth-sage/80 flex flex-wrap gap-4">
+            <span>Shop the collection</span>
+            <span>•</span>
+            <span>Start a CSR artisan partnership</span>
+            <span>•</span>
+            <span>Register as an artisan / cluster</span>
+            <span>•</span>
+            <span>Request our impact deck</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="bg-earth-dark text-earth-sage/90 py-10 border-t border-earth-moss">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div>
+        <strong>YarnAbhusan</strong> · Where thread becomes adornment, and weaving becomes dignity.
+        <div class="text-slate-500 mt-0.5">A Kalpavriksh brand · part of the Basal Initiatives ecosystem</div>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="index.html" class="hover:text-white">Kalpavriksh Home</a>
+        <a href="farmade.html" class="hover:text-white">FarMade</a>
+        <a href="waste.html" class="hover:text-white">Waste</a>
+        <a href="wash.html" class="hover:text-white">WASH</a>
+        <a href="sustainable-livelihood-centres.html" class="hover:text-white">Livelihood Centres</a>
+        <a href="swasthvriksh.html" class="hover:text-white">SwasthVriksh</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

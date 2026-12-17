@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waste (4Rs Loop) | Kalpavriksh Core Initiative</title>
+  <meta name="description" content="Waste is not the problem. Wasted waste is. Kalpavriksh builds circular 4R waste systems across villages, wards and households in Eastern India and the Northeast.">
+  
+  <link rel="icon" type="image/jpeg" href="assets/images/kalpavriksh-logo.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            earth: {
+              dark: '#28301C',
+              moss: '#323D25',
+              gold: '#9A7E3B',
+              sage: '#D2CF9A',
+            },
+            forest: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#9A7E3B',
+              600: '#323D25',
+              700: '#323D25',
+              800: '#323D25',
+              900: '#28301C',
+              950: '#28301C',
+            },
+            brandTeal: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandRust: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandOchre: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#9A7E3B',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandBlue: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandLime: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-earth-sage text-earth-dark antialiased font-sans selection:bg-earth-sage/40 selection:text-earth-dark">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-earth-dark text-earth-sage py-2 sm:py-2.5 px-3 sm:px-6 border-b border-earth-moss">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 sm:gap-4 text-center sm:text-left">
+      <!-- Identity Tag -->
+      <div class="flex items-center justify-center sm:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-earth-gold animate-pulse shrink-0"></span>
+        <span class="font-medium text-[11px] sm:text-xs text-earth-sage tracking-wide">
+          <span class="hidden sm:inline">Waste · A Kalpavriksh Core Initiative</span>
+          <span class="sm:hidden font-semibold">Waste (4Rs Loop) · Kalpavriksh</span>
+        </span>
+      </div>
+      <!-- Contact Info -->
+      <div class="flex items-center justify-center gap-2.5 sm:gap-4 text-[11px] sm:text-xs text-earth-sage/90">
+        <a href="mailto:business@kalpavrikshfoundation.org" class="hover:text-white transition-colors flex items-center gap-1.5 text-earth-sage">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span class="hidden xs:inline">business@kalpavrikshfoundation.org</span>
+          <span class="xs:hidden">Email Desk</span>
+        </a>
+        <span class="text-earth-moss select-none">|</span>
+        <a href="https://wa.me/917873112221?text=Hello%20Waste%20Initiative" target="_blank" class="hover:text-white transition-colors flex items-center gap-1 text-earth-sage font-semibold">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span>+91 7873 11 2221</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="sticky top-0 z-50 navbar-glass shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-14 w-auto object-contain mix-blend-multiply">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center space-x-1">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition">Home</a>
+          
+          <!-- Brands Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition focus:outline-none">
+              <span>Brands</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-earth-moss"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-80 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="yarnabhusan.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item">
+                <div class="w-10 h-10 rounded-lg bg-brandRust-50 text-brandRust-500 flex items-center justify-center shrink-0 border border-brandRust-100">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandRust-600">YarnAbhusan</div>
+                  <div class="text-xs text-slate-500">Handlooms & handicrafts artisan enterprise.</div>
+                </div>
+              </a>
+              <a href="farmade.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-500 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="apple" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandOchre-600">FarMade</div>
+                  <div class="text-xs text-slate-500">Agri-commodities & village-level value addition.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Core Initiatives Dropdown Active -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold text-brandLime-700 bg-brandLime-50 focus:outline-none">
+              <span>Core Initiatives</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-brandLime-600"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-96 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="waste.html" class="flex items-start gap-3 p-3 rounded-xl bg-brandLime-50/70 border border-brandLime-100 transition">
+                <div class="w-10 h-10 rounded-lg bg-brandLime-500 text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="recycle" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-brandLime-800">Waste (4Rs Loop)</div>
+                  <div class="text-xs text-slate-500">Reduce, Reuse, Recycle & Recover.</div>
+                </div>
+              </a>
+              <a href="wash.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandTeal-50 text-brandTeal-500 flex items-center justify-center shrink-0 border border-brandTeal-100">
+                  <i data-lucide="droplets" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandTeal-600">WASH</div>
+                  <div class="text-xs text-slate-500">Water, sanitation & enduring hygiene.</div>
+                </div>
+              </a>
+              <a href="sustainable-livelihood-centres.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandOchre-700">Sustainable Livelihood Centres</div>
+                  <div class="text-xs text-slate-500">Local skills, enterprise & market linkage.</div>
+                </div>
+              </a>
+              <a href="swasthvriksh.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandBlue-50 text-brandBlue-500 flex items-center justify-center shrink-0 border border-brandBlue-100">
+                  <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandBlue-600">SwasthVriksh Clinic</div>
+                  <div class="text-xs text-slate-500">Doorstep care & Swasth Prahari team.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Section anchors -->
+          <a href="#problem" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Problem</a>
+          <a href="#approach" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Approach</a>
+          <a href="#architecture" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Architecture</a>
+          <a href="#model" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Model</a>
+          <a href="#funding" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Funding</a>
+          <a href="#impact" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Impact</a>
+          <a href="#trust" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Trust</a>
+          <a href="#contact" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Contact</a>
+        </nav>
+
+        <!-- Right CTA Button -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#contact" class="open-partner-modal inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition shadow-sm">
+            <span>Partner with the Loop</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <div class="lg:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="p-2.5 rounded-xl text-slate-700 hover:text-brandLime-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brandLime-500 transition">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Pop-Type Mobile Navigation Menu Modal -->
+  <div id="mobile-menu" class="mobile-pop-overlay lg:hidden">
+    <div class="mobile-pop-card flex flex-col max-h-[88vh]">
+      
+      <!-- Pop Card Header -->
+      <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50/70 shrink-0">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-10 w-auto object-contain">
+        </a>
+        <button id="mobile-menu-close" type="button" aria-label="Close menu" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 active:scale-95 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Scrollable Navigation Items -->
+      <div class="flex-1 overflow-y-auto px-5 py-3 space-y-3">
+        
+        <!-- Primary Page Links -->
+        <div class="space-y-1">
+          <a href="index.html" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="home" class="w-4 h-4 text-slate-400"></i>
+            <span>Main Home Portal</span>
+          </a>
+          <a href="waste.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-bold text-brandLime-900 bg-brandLime-50/90 border border-brandLime-200/80 transition">
+            <span class="flex items-center gap-3">
+              <i data-lucide="recycle" class="w-4 h-4 text-brandLime-600"></i>
+              <span>Waste (4Rs Loop) Home</span>
+            </span>
+            <span class="text-[10px] uppercase tracking-wider font-extrabold text-brandLime-700 bg-white px-2 py-0.5 rounded-full border border-brandLime-200">Active</span>
+          </a>
+          <a href="#problem" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandLime-700 hover:bg-slate-50 transition">
+            <i data-lucide="alert-circle" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Problem & Delivery Gap</span>
+          </a>
+          <a href="#approach" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandLime-700 hover:bg-slate-50 transition">
+            <i data-lucide="lightbulb" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Decentralized Approach</span>
+          </a>
+          <a href="#architecture" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandLime-700 hover:bg-slate-50 transition">
+            <i data-lucide="layers" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>The 4 Rs Architecture</span>
+          </a>
+          <a href="#model" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandLime-700 hover:bg-slate-50 transition">
+            <i data-lucide="workflow" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Delivery Model</span>
+          </a>
+          <a href="#funding" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandLime-700 hover:bg-slate-50 transition">
+            <i data-lucide="wallet" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Funding Stack</span>
+          </a>
+          <a href="#impact" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandLime-700 hover:bg-slate-50 transition">
+            <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Verified Impact Indicators</span>
+          </a>
+        </div>
+
+        <!-- Explore Other Initiatives & Brands -->
+        <div class="pt-2 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3.5 mb-1.5 flex items-center justify-between">
+            <span>Explore Other Initiatives & Brands</span>
+          </div>
+          <div class="space-y-1">
+            <a href="wash.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandTeal-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandTeal-700">WASH (Water & Sanitation)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandTeal-600 transition"></i>
+            </a>
+            <a href="sustainable-livelihood-centres.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandOchre-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandOchre-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandOchre-700">Sustainable Livelihood Centres</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandOchre-600 transition"></i>
+            </a>
+            <a href="swasthvriksh.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandBlue-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandBlue-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandBlue-700">SwasthVriksh Clinic</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandBlue-600 transition"></i>
+            </a>
+            <a href="yarnabhusan.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandRust-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandRust-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandRust-700">YarnAbhusan (Weavers & Artisans)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandRust-600 transition"></i>
+            </a>
+            <a href="farmade.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandOchre-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandOchre-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandOchre-700">FarMade (Agri & Fresh Produce)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandOchre-600 transition"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pop Card Footer Actions -->
+      <div class="p-4 border-t border-slate-100 bg-slate-50/80 space-y-2.5 shrink-0">
+        <button type="button" class="open-partner-modal w-full py-2.5 rounded-xl font-bold text-sm text-center text-white bg-forest-900 hover:bg-forest-800 active:scale-[0.98] transition shadow flex items-center justify-center gap-2">
+          <span>Partner With the Loop</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <a href="https://wa.me/917873112221?text=Hello%20Waste%20Initiative" target="_blank" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-green-50 text-green-700 hover:bg-green-100 font-semibold border border-green-200 transition">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-green-600"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="tel:+917873112221" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-slate-700 hover:bg-slate-100 font-semibold border border-slate-200 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-500"></i>
+            <span>Call Desk</span>
+          </a>
+        </div>
+
+        <div class="text-center text-[11px] text-slate-400 truncate pt-0.5">
+          business@kalpavrikshfoundation.org
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="relative bg-earth-dark py-16 sm:py-24 border-b border-earth-sage/40 overflow-hidden bg-cover bg-center" style="background-image: url('assets/images/hero-waste.jpg');">
+    <!-- Gradient Overlay for Contrast & Brand Tone -->
+    <div class="absolute inset-0 bg-gradient-to-r from-earth-sage/95 via-earth-sage/85 to-earth-sage/75 backdrop-blur-[1px]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 text-earth-dark border border-earth-gold/40 shadow-sm text-xs font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-earth-gold"></span>
+          <span>A Kalpavriksh Core Initiative</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-earth-dark tracking-tight leading-[1.15]">
+          Waste is not the problem. <br>
+          <span class="font-serif italic text-earth-moss underline decoration-earth-gold/70 decoration-2 underline-offset-4">Wasted waste is.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg text-earth-moss leading-relaxed">
+          True environmental sustainability cannot be achieved by managing waste at the end of the pipe. It demands innovation across all four Rs: Reduce, Reuse, Recycle and Recover. Kalpavriksh builds this loop where it actually has to work: in villages, wards and households across Eastern India and the Northeast.
+        </p>
+
+        <p class="mt-2 text-sm font-bold text-brandLime-700 uppercase tracking-wider">
+          Reduce · Reuse · Recycle · Recover
+        </p>
+
+        <!-- CTAs -->
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="px-6 py-3 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition shadow-sm">
+            Partner with the Loop
+          </a>
+          <a href="#funding" class="px-6 py-3 rounded-xl font-bold text-xs text-forest-900 bg-white hover:bg-slate-50 border border-slate-300 transition shadow-sm">
+            Partner with us (CSR)
+          </a>
+          <a href="#impact" class="px-6 py-3 rounded-xl font-bold text-xs text-brandLime-800 bg-brandLime-50 hover:bg-brandLime-100 border border-brandLime-200 transition">
+            Request Impact Deck
+          </a>
+        </div>
+
+        <!-- 4 Badges -->
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 pt-8 border-t border-slate-200">
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandLime-700 block">Community Owned</span>
+            <span class="text-[10px] text-slate-500">SHGs, Eco-Clubs & Panchayats</span>
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandLime-700 block">Livelihood Linked</span>
+            <span class="text-[10px] text-slate-500">Paid Local Recycling Work</span>
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandLime-700 block">Verified Impact</span>
+            <span class="text-[10px] text-slate-500">Metric Tonnes & GHG Measured</span>
+          </div>
+          <div class="p-3 bg-white rounded-xl border border-slate-200 text-center">
+            <span class="text-xs font-bold text-brandLime-700 block">Government Aligned</span>
+            <span class="text-[10px] text-slate-500">SBM 2.0 & Mission LiFE</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section id="problem" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandLime-700 bg-brandLime-50 px-3 py-1 rounded-full border border-brandLime-200">Delivery Gap</span>
+          <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Why This Vertical Exists</h2>
+          <p class="text-sm text-slate-600 mt-4 leading-relaxed">
+            The vertical is designed around a real delivery gap, not only a theme.
+          </p>
+
+          <p class="text-xs text-slate-600 mt-3 leading-relaxed">
+            India generates over 1.7 lakh tonnes of solid waste every day, and a large share is still burned, buried or dumped, releasing carbon, poisoning soil and water, and erasing value that should have stayed in the local economy. The technology to fix much of this already exists.
+          </p>
+          
+          <p class="text-xs text-slate-600 mt-3 leading-relaxed">
+            What is missing is adoption at community level and proof that change actually happened. Segregation bins go unused, compost pits are abandoned, and awareness drives often end when the banner comes down.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="h-60 rounded-3xl overflow-hidden shadow-sm border border-slate-200 relative mb-6">
+            <img src="assets/images/hero-waste.jpg" alt="Circular Waste Model" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            <span class="absolute bottom-3 left-4 text-xs font-semibold text-white">Circular Village Ecology & Composting Hubs</span>
+          </div>
+          <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200">
+            <span class="text-xs font-bold text-forest-900 uppercase">The Critical Delivery Deficit</span>
+            <div class="mt-4 space-y-3">
+              <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs flex items-start gap-2.5">
+                <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-500 shrink-0 mt-0.5"></i>
+                <span>Open burning and dumpsites release toxins and greenhouse gases into village commons.</span>
+              </div>
+              <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs flex items-start gap-2.5">
+                <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-500 shrink-0 mt-0.5"></i>
+                <span>Infrastructure without local ownership lapses into disuse within months of project closure.</span>
+              </div>
+              <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs flex items-start gap-2.5">
+                <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-500 shrink-0 mt-0.5"></i>
+                <span>Informal waste workers and pickers operate in hazardous, unrecognised conditions without dignity.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Approach Section -->
+  <section id="approach" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandLime-700 bg-brandLime-50 px-3 py-1 rounded-full border border-brandLime-200">The Donor Idea To Remember</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">A Circular Loop with 4 Interlocking Stages</h2>
+        <p class="text-earth-moss text-sm mt-3 leading-relaxed">
+          Kalpavriksh treats waste not as a disposal problem but as a circular system with four interlocking stages. Cut what you can at source, keep what is usable in circulation, recover materials from what is left, and pull energy and nutrients from the rest. Around every stage, the model engineers in livelihood and measurement so adoption sustains itself and funders can credibly report impact.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Architecture: The 4 Rs Grid -->
+  <section id="architecture" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandLime-700 bg-brandLime-50 px-3 py-1 rounded-full border border-brandLime-200">Architecture</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">The Four Rs Architecture</h2>
+        <p class="text-earth-moss text-sm mt-3">What Kalpavriksh does on the ground, how it is delivered, and what a donor can report.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- R1: Reduce -->
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+            <div>
+              <span class="text-xs font-bold text-brandLime-600 uppercase">Stage 01</span>
+              <h3 class="text-2xl font-extrabold text-forest-900 mt-0.5">Reduce</h3>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 bg-slate-100 rounded-lg text-slate-700">Stopping waste before it starts</span>
+          </div>
+
+          <div class="mt-4 space-y-3 text-xs">
+            <div>
+              <strong class="text-slate-900 block">What we do:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">Behaviour-change campaigns to cut single-use plastic, food waste and over-consumption; sustainable-agriculture training that lowers chemical and water inputs; energy and water literacy in schools and households.</p>
+            </div>
+            <div>
+              <strong class="text-slate-900 block">How we do it:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">School eco-clubs, Mission LiFE chapters, farmer field schools and SHG-led awareness networks embedded in existing community structures.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 text-brandLime-700 font-semibold">
+              Donor outcome: Fewer tonnes generated, measured against household baselines.
+            </div>
+          </div>
+        </div>
+
+        <!-- R2: Reuse -->
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+            <div>
+              <span class="text-xs font-bold text-brandLime-600 uppercase">Stage 02</span>
+              <h3 class="text-2xl font-extrabold text-forest-900 mt-0.5">Reuse</h3>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 bg-slate-100 rounded-lg text-slate-700">Keeping value in circulation</span>
+          </div>
+
+          <div class="mt-4 space-y-3 text-xs">
+            <div>
+              <strong class="text-slate-900 block">What we do:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">Community repair-and-reuse centres, cloth-bag and refill drives, redistribution of usable goods, and greywater reuse for kitchen gardens.</p>
+            </div>
+            <div>
+              <strong class="text-slate-900 block">How we do it:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">Reuse hubs run by SHGs and youth groups as small enterprises so repair becomes a paid local service, not charity.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 text-brandLime-700 font-semibold">
+              Donor outcome: Items and litres of water kept in use; local repair livelihoods created.
+            </div>
+          </div>
+        </div>
+
+        <!-- R3: Recycle -->
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+            <div>
+              <span class="text-xs font-bold text-brandLime-600 uppercase">Stage 03</span>
+              <h3 class="text-2xl font-extrabold text-forest-900 mt-0.5">Recycle</h3>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 bg-slate-100 rounded-lg text-slate-700">Turning waste into supply chains</span>
+          </div>
+
+          <div class="mt-4 space-y-3 text-xs">
+            <div>
+              <strong class="text-slate-900 block">What we do:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">Source segregation at household level, community Material Recovery Facilities (MRFs), plastic and e-waste collection drives, and dignified integration of waste-pickers.</p>
+            </div>
+            <div>
+              <strong class="text-slate-900 block">How we do it:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">MRFs partnered with urban local bodies and panchayats, supplied by SHG-led collection micro-enterprises.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 text-brandLime-700 font-semibold">
+              Donor outcome: Tonnes recycled, waste-pickers formalised and recyclate revenue generated.
+            </div>
+          </div>
+        </div>
+
+        <!-- R4: Recover -->
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+            <div>
+              <span class="text-xs font-bold text-brandLime-600 uppercase">Stage 04</span>
+              <h3 class="text-2xl font-extrabold text-forest-900 mt-0.5">Recover</h3>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 bg-slate-100 rounded-lg text-slate-700">Pulling energy & nutrients from residue</span>
+          </div>
+
+          <div class="mt-4 space-y-3 text-xs">
+            <div>
+              <strong class="text-slate-900 block">What we do:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">Wet-waste composting, vermicomposting, community biogas units, and conversion of agricultural residue into compost or energy instead of open burning.</p>
+            </div>
+            <div>
+              <strong class="text-slate-900 block">How we do it:</strong>
+              <p class="text-slate-600 mt-0.5 leading-relaxed">Decentralised compost and biogas units aligned with GOBARdhan and fed by village residue-aggregation networks.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 text-brandLime-700 font-semibold">
+              Donor outcome: Clean energy and organic fertiliser recovered; open burning and emissions avoided.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Model: How We Work (4 Pillars) -->
+  <section id="model" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandLime-700 bg-brandLime-50 px-3 py-1 rounded-full border border-brandLime-200">Model</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">How We Work</h2>
+        <p class="text-earth-moss text-sm mt-3">A concise delivery model for adoption, convergence, livelihood and proof.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        
+        <div class="shadcn-card bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-forest-900 text-white font-bold text-xs flex items-center justify-center mb-3">1</div>
+          <h4 class="font-bold text-sm text-forest-900">Community-Owned</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Mobilise through SHGs, eco-clubs and panchayats so practice survives long after the project team departs.
+          </p>
+        </div>
+
+        <div class="shadcn-card bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-forest-900 text-white font-bold text-xs flex items-center justify-center mb-3">2</div>
+          <h4 class="font-bold text-sm text-forest-900">Convergence-Led</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Layer CSR funding with SBM 2.0, Mission LiFE, GOBARdhan, DAY-NRLM and EPR rules so every rupee is multiplied.
+          </p>
+        </div>
+
+        <div class="shadcn-card bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-forest-900 text-white font-bold text-xs flex items-center justify-center mb-3">3</div>
+          <h4 class="font-bold text-sm text-forest-900">Livelihood-Linked</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Every R creates income for collectors, operators and mechanics so the loop becomes completely self-sustaining.
+          </p>
+        </div>
+
+        <div class="shadcn-card bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-forest-900 text-white font-bold text-xs flex items-center justify-center mb-3">4</div>
+          <h4 class="font-bold text-sm text-forest-900">Verified, Not Assumed</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Outcomes are independently measured through the Basal ecosystem verification and data capability.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Funding Stack & Convergence Multiplier -->
+  <section id="funding" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandLime-700 bg-brandLime-50 px-3 py-1 rounded-full border border-brandLime-200">CSR Deployment</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Where Your Funding Goes</h2>
+        <p class="text-earth-moss text-sm mt-3">The contribution is deployed across a transparent stack, not a vague line item.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-10">
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandLime-700 uppercase">Stack 01</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Community Mobilisation</div>
+          <div class="text-xs text-slate-500 mt-1">Lasting behaviour change and source segregation at household scale.</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandLime-700 uppercase">Stack 02</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">MRFs & Biogas Units</div>
+          <div class="text-xs text-slate-500 mt-1">Physical, visible circular infrastructure and collection units.</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandLime-700 uppercase">Stack 03</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">SHG & Worker Enterprise</div>
+          <div class="text-xs text-slate-500 mt-1">Dignified, equipped and durable green livelihoods.</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandLime-700 uppercase">Stack 04</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Monitoring & Verification</div>
+          <div class="text-xs text-slate-500 mt-1">A defensible, auditable environmental impact report.</div>
+        </div>
+      </div>
+
+      <!-- Convergence Multiplier -->
+      <div class="p-6 rounded-2xl bg-earth-sage/45 border border-earth-gold/40 text-center max-w-3xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-earth-dark">The Convergence Multiplier</span>
+        <p class="text-xs text-earth-moss mt-1 leading-relaxed">
+          Because CSR funding is stacked on existing government schemes, one donor contribution can unlock public infrastructure and subsidy alongside it, making the money work several times harder.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Impact What You Can See And Report -->
+  <section id="impact" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandLime-700 bg-brandLime-50 px-3 py-1 rounded-full border border-brandLime-200">Verified Indicators</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">What You Can See And Report</h2>
+        <p class="text-earth-moss text-sm mt-3">Every partnership reports against hard, verified environmental and social metrics.</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 mb-12">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Diversion Metric</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Waste Diverted from Dumps</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">Measured in metric tonnes</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Climate Metric</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">GHG Emissions Avoided</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">tCO2e avoided from open burns</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Household Practice</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Source Segregation</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">Audited household compliance</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Water Conservation</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Greywater Reused</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">In kilolitres for gardens</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Resource Recovery</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Clean Energy & Compost</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">Biogas m³ & organic fertilizer</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Livelihoods Created</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Jobs for SHGs & Pickers</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">Dignified monthly income</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Settlements Transformed</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Villages Declared Circular</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">100% loop completion status</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Convergence Value</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Public Funds Unlocked</div>
+          <div class="text-[11px] text-brandLime-700 mt-1">SBM & GOBARdhan co-finance</div>
+        </div>
+      </div>
+
+      <!-- SDG Mapping -->
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold text-slate-400 uppercase">SDG Alignment</span>
+          <div class="text-sm font-bold text-forest-900 mt-0.5">Primary: SDG 12 (Responsible Consumption & Production)</div>
+          <div class="text-xs text-slate-500">Supporting: SDG 6, 7, 8 | Cross-cutting: SDG 11, 13, 15</div>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-8 h-8 rounded-lg bg-amber-500 text-white font-bold flex items-center justify-center text-xs">12</span>
+          <span class="w-8 h-8 rounded-lg bg-cyan-600 text-white font-bold flex items-center justify-center text-xs">6</span>
+          <span class="w-8 h-8 rounded-lg bg-yellow-500 text-white font-bold flex items-center justify-center text-xs">7</span>
+          <span class="w-8 h-8 rounded-lg bg-green-700 text-white font-bold flex items-center justify-center text-xs">13</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Trust Section -->
+  <section id="trust" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandLime-700 bg-brandLime-50 px-3 py-1 rounded-full border border-brandLime-200">Trust</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Why Kalpavriksh</h2>
+        <p class="text-earth-moss text-sm mt-3">One accountable partner for field delivery, convergence and proof.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Full-Loop Delivery</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Kalpavriksh mobilises the community and runs on-ground 4R work, Basal installs technology and verifies results, and Kalpavriksh Exim structures and reports.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Rooted in High-Need Belts</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Deep operational presence across Odisha, Chhattisgarh, Jharkhand, Bihar and Seven Sister states.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Proof, Not Promises</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Independent verification is built into the model, not added at the end.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Government-Aligned</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Every programme maps directly to national missions: SBM 2.0, Mission LiFE, GOBARdhan and SDGs.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Get Involved -->
+  <section id="contact" class="py-20 bg-earth-sage">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-earth-dark text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden border border-earth-moss">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-earth-gold">Get Involved</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            Fund a loop that closes, and proves it.
+          </h2>
+          <p class="mt-4 text-sm text-earth-sage/90 leading-relaxed">
+            Whether you are a CSR team, a foundation or an individual donor, Kalpavriksh turns your contribution into circular infrastructure, local livelihoods and verified environmental impact you can stand behind.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+            <a href="mailto:business@kalpavrikshfoundation.org?subject=Waste%20Vertical%20Partnership" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-dark bg-earth-sage hover:bg-white transition flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-earth-gold"></i>
+              <span>business@kalpavrikshfoundation.org</span>
+            </a>
+            <a href="https://wa.me/917873112221?text=Hello%20Kalpavriksh,%20I%20am%20interested%20in%20the%20Waste%20vertical" target="_blank" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-sage bg-earth-moss hover:bg-earth-gold hover:text-white border border-earth-gold/40 transition flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-earth-sage"></i>
+              <span>+91 7873 11 2221 (WhatsApp)</span>
+            </a>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-earth-moss text-xs text-earth-sage/80 flex flex-wrap gap-4">
+            <span>Start a CSR partnership</span>
+            <span>•</span>
+            <span>Donate to the Waste vertical</span>
+            <span>•</span>
+            <span>Request our impact deck</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="bg-earth-dark text-earth-sage/90 py-10 border-t border-earth-moss">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div>
+        <strong>Waste (4Rs Loop)</strong> · Reduce. Reuse. Recycle. Recover.
+        <div class="text-slate-500 mt-0.5">Kalpavriksh - regeneration, rooted in community. Part of the Basal Initiatives ecosystem.</div>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="index.html" class="hover:text-white">Kalpavriksh Home</a>
+        <a href="wash.html" class="hover:text-white">WASH</a>
+        <a href="sustainable-livelihood-centres.html" class="hover:text-white">Livelihood Centres</a>
+        <a href="swasthvriksh.html" class="hover:text-white">SwasthVriksh</a>
+        <a href="yarnabhusan.html" class="hover:text-white">YarnAbhusan</a>
+        <a href="farmade.html" class="hover:text-white">FarMade</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

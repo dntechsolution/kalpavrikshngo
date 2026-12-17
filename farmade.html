@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarMade | The Agri-Commodities & Fresh-Produce Brand of Kalpavriksh</title>
+  <meta name="description" content="Farm-made, not factory-made. Owned by the hands that grow it. FarMade brings agri-commodities, fresh vegetables and fruits from local farms to the shelf with village-level value addition.">
+  
+  <link rel="icon" type="image/jpeg" href="assets/images/kalpavriksh-logo.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            earth: {
+              dark: '#28301C',
+              moss: '#323D25',
+              gold: '#9A7E3B',
+              sage: '#D2CF9A',
+            },
+            forest: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#9A7E3B',
+              600: '#323D25',
+              700: '#323D25',
+              800: '#323D25',
+              900: '#28301C',
+              950: '#28301C',
+            },
+            brandTeal: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandRust: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandOchre: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#9A7E3B',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandBlue: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandLime: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-earth-sage text-earth-dark antialiased font-sans selection:bg-earth-sage/40 selection:text-earth-dark">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-earth-dark text-earth-sage py-2 sm:py-2.5 px-3 sm:px-6 border-b border-earth-moss">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 sm:gap-4 text-center sm:text-left">
+      <!-- Identity Tag -->
+      <div class="flex items-center justify-center sm:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-earth-gold animate-pulse shrink-0"></span>
+        <span class="font-medium text-[11px] sm:text-xs text-earth-sage tracking-wide">
+          <span class="hidden sm:inline">FarMade · A Kalpavriksh Social Enterprise Brand</span>
+          <span class="sm:hidden font-semibold">FarMade · Kalpavriksh Brand</span>
+        </span>
+      </div>
+      <!-- Contact Info -->
+      <div class="flex items-center justify-center gap-2.5 sm:gap-4 text-[11px] sm:text-xs text-earth-sage/90">
+        <a href="mailto:business@kalpavrikshfoundation.org" class="hover:text-white transition-colors flex items-center gap-1.5 text-earth-sage">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span class="hidden xs:inline">business@kalpavrikshfoundation.org</span>
+          <span class="xs:hidden">Email Desk</span>
+        </a>
+        <span class="text-earth-moss select-none">|</span>
+        <a href="https://wa.me/917873112221?text=Hello%20FarMade" target="_blank" class="hover:text-white transition-colors flex items-center gap-1 text-earth-sage font-semibold">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span>+91 7873 11 2221</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="sticky top-0 z-50 navbar-glass shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-14 w-auto object-contain mix-blend-multiply">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center space-x-1">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition">Home</a>
+          
+          <!-- Brands Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold text-brandOchre-800 bg-brandOchre-50 focus:outline-none">
+              <span>Brands</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-brandOchre-500"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-80 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="yarnabhusan.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item">
+                <div class="w-10 h-10 rounded-lg bg-brandRust-50 text-brandRust-500 flex items-center justify-center shrink-0 border border-brandRust-100">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandRust-600">YarnAbhusan</div>
+                  <div class="text-xs text-slate-500">Handlooms & handicrafts artisan enterprise.</div>
+                </div>
+              </a>
+              <a href="farmade.html" class="flex items-start gap-3 p-3 rounded-xl bg-brandOchre-50/70 border border-brandOchre-100 transition mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-500 text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="apple" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-brandOchre-800">FarMade</div>
+                  <div class="text-xs text-slate-500">Agri-commodities & village-level value addition.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Core Initiatives Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition focus:outline-none">
+              <span>Core Initiatives</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-earth-moss"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-96 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="waste.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition">
+                <div class="w-10 h-10 rounded-lg bg-brandLime-50 text-brandLime-600 flex items-center justify-center shrink-0 border border-brandLime-100">
+                  <i data-lucide="recycle" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">Waste (4Rs Loop)</div>
+                  <div class="text-xs text-slate-500">Reduce, Reuse, Recycle & Recover.</div>
+                </div>
+              </a>
+              <a href="wash.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandTeal-50 text-brandTeal-500 flex items-center justify-center shrink-0 border border-brandTeal-100">
+                  <i data-lucide="droplets" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">WASH</div>
+                  <div class="text-xs text-slate-500">Water, sanitation & enduring hygiene.</div>
+                </div>
+              </a>
+              <a href="sustainable-livelihood-centres.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">Sustainable Livelihood Centres</div>
+                  <div class="text-xs text-slate-500">Local skills, enterprise & market linkage.</div>
+                </div>
+              </a>
+              <a href="swasthvriksh.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandBlue-50 text-brandBlue-500 flex items-center justify-center shrink-0 border border-brandBlue-100">
+                  <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900">SwasthVriksh Clinic</div>
+                  <div class="text-xs text-slate-500">Doorstep care & Swasth Prahari team.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Section anchors -->
+          <a href="#story" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Story</a>
+          <a href="#promise" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Promise</a>
+          <a href="#model" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Model</a>
+          <a href="#audience" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Audience</a>
+          <a href="#funding" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Funding</a>
+          <a href="#impact" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Impact</a>
+          <a href="#trust" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Trust</a>
+          <a href="#contact" class="px-2.5 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45">Contact</a>
+        </nav>
+
+        <!-- Right CTA Button -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#contact" class="open-partner-modal inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-earth-sage bg-earth-dark hover:bg-earth-moss transition shadow-sm border border-earth-moss">
+            <span>Partner With FarMade</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-earth-gold"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <div class="lg:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="p-2.5 rounded-xl text-slate-700 hover:text-brandOchre-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brandOchre-500 transition">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Pop-Type Mobile Navigation Menu Modal -->
+  <div id="mobile-menu" class="mobile-pop-overlay lg:hidden">
+    <div class="mobile-pop-card flex flex-col max-h-[88vh]">
+      
+      <!-- Pop Card Header -->
+      <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50/70 shrink-0">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-10 w-auto object-contain">
+        </a>
+        <button id="mobile-menu-close" type="button" aria-label="Close menu" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 active:scale-95 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Scrollable Navigation Items -->
+      <div class="flex-1 overflow-y-auto px-5 py-3 space-y-3">
+        
+        <!-- Primary Page Links -->
+        <div class="space-y-1">
+          <a href="index.html" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="home" class="w-4 h-4 text-slate-400"></i>
+            <span>Main Home Portal</span>
+          </a>
+          <a href="farmade.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-bold text-brandOchre-900 bg-brandOchre-50/90 border border-brandOchre-200/80 transition">
+            <span class="flex items-center gap-3">
+              <i data-lucide="apple" class="w-4 h-4 text-brandOchre-600"></i>
+              <span>FarMade Home</span>
+            </span>
+            <span class="text-[10px] uppercase tracking-wider font-extrabold text-brandOchre-700 bg-white px-2 py-0.5 rounded-full border border-brandOchre-200">Active</span>
+          </a>
+          <a href="#story" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandOchre-700 hover:bg-slate-50 transition">
+            <i data-lucide="book-open" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Brand Story</span>
+          </a>
+          <a href="#promise" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandOchre-700 hover:bg-slate-50 transition">
+            <i data-lucide="sprout" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Promise & Produce Lines</span>
+          </a>
+          <a href="#model" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandOchre-700 hover:bg-slate-50 transition">
+            <i data-lucide="workflow" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>5-Stage Farm-to-Shelf Model</span>
+          </a>
+          <a href="#audience" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandOchre-700 hover:bg-slate-50 transition">
+            <i data-lucide="door-open" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Three Doors (Audience)</span>
+          </a>
+          <a href="#funding" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandOchre-700 hover:bg-slate-50 transition">
+            <i data-lucide="wallet" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>CSR Funding Stack</span>
+          </a>
+          <a href="#impact" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandOchre-700 hover:bg-slate-50 transition">
+            <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Reportable Impact</span>
+          </a>
+        </div>
+
+        <!-- Explore Other Verticals -->
+        <div class="pt-2 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3.5 mb-1.5 flex items-center justify-between">
+            <span>Explore Other Verticals</span>
+          </div>
+          <div class="space-y-1">
+            <a href="yarnabhusan.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandRust-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandRust-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandRust-700">YarnAbhusan (Weavers & Artisans)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandRust-600 transition"></i>
+            </a>
+            <a href="waste.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandLime-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandLime-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandLime-700">Waste (4Rs Circular Loop)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandLime-600 transition"></i>
+            </a>
+            <a href="wash.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandTeal-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandTeal-700">WASH (Water & Sanitation)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandTeal-600 transition"></i>
+            </a>
+            <a href="sustainable-livelihood-centres.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandOchre-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandOchre-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandOchre-700">Sustainable Livelihood Centres</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandOchre-600 transition"></i>
+            </a>
+            <a href="swasthvriksh.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandBlue-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandBlue-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandBlue-700">SwasthVriksh Clinic</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandBlue-600 transition"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pop Card Footer Actions -->
+      <div class="p-4 border-t border-slate-100 bg-slate-50/80 space-y-2.5 shrink-0">
+        <button type="button" class="open-partner-modal w-full py-2.5 rounded-xl font-bold text-sm text-center text-earth-sage bg-earth-dark hover:bg-earth-moss active:scale-[0.98] transition shadow flex items-center justify-center gap-2">
+          <span>Partner With FarMade</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 text-earth-gold"></i>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <a href="https://wa.me/917873112221?text=Hello%20FarMade" target="_blank" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-green-50 text-green-700 hover:bg-green-100 font-semibold border border-green-200 transition">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-green-600"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="tel:+917873112221" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-slate-700 hover:bg-slate-100 font-semibold border border-slate-200 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-500"></i>
+            <span>Call Desk</span>
+          </a>
+        </div>
+
+        <div class="text-center text-[11px] text-slate-400 truncate pt-0.5">
+          business@kalpavrikshfoundation.org
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="relative bg-earth-dark py-16 sm:py-24 border-b border-earth-sage/50 overflow-hidden bg-cover bg-center" style="background-image: url('assets/images/hero-farmade.jpg');">
+    <!-- Gradient Overlay for Contrast & Brand Tone -->
+    <div class="absolute inset-0 bg-gradient-to-r from-earth-sage/95 via-earth-sage/85 to-earth-sage/75 backdrop-blur-[1px]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 text-earth-dark border border-earth-gold/40 shadow-sm text-xs font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-earth-gold"></span>
+          <span>The Agri-Commodities & Fresh-Produce Brand of Kalpavriksh</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-earth-dark tracking-tight leading-[1.15]">
+          From our farms. Cleaned, processed and packed by our own. <br>
+          <span class="font-serif italic text-earth-moss underline decoration-earth-gold/70 decoration-2 underline-offset-4">Straight to your shelf.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg text-earth-moss leading-relaxed">
+          FarMade brings agri-commodities, fresh vegetables and fruits from the farms of Eastern India and the Northeast to your shelf, with value addition done at village level by SHGs and FPOs.
+        </p>
+
+        <p class="mt-2 text-sm font-serif italic text-earth-moss">
+          Farm-made, not factory-made. Owned by the hands that grow it.
+        </p>
+
+        <!-- CTAs -->
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-sage bg-earth-dark hover:bg-earth-moss transition shadow-sm border border-earth-moss">
+            Shop Fresh & Packed
+          </a>
+          <a href="#funding" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-dark bg-white hover:bg-earth-sage/20 border border-earth-gold/40 transition shadow-sm">
+            Partner with us (CSR)
+          </a>
+          <a href="#audience" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-dark bg-white/85 hover:bg-white border border-earth-gold/45 shadow-sm transition">
+            Source from us / Register FPO
+          </a>
+        </div>
+
+        <!-- 4 Badges -->
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 pt-8 border-t border-earth-gold/25">
+          <div class="p-3 bg-white/95 rounded-xl border border-earth-sage/60 text-center">
+            <span class="text-xs font-bold text-earth-dark block">Fair Income</span>
+            <span class="text-[10px] text-earth-gold font-medium">Full Margin to Growers</span>
+          </div>
+          <div class="p-3 bg-white/95 rounded-xl border border-earth-sage/60 text-center">
+            <span class="text-xs font-bold text-earth-dark block">Traceable</span>
+            <span class="text-[10px] text-earth-gold font-medium">Farm Cluster Origin</span>
+          </div>
+          <div class="p-3 bg-white/95 rounded-xl border border-earth-sage/60 text-center">
+            <span class="text-xs font-bold text-earth-dark block">Community Owned</span>
+            <span class="text-[10px] text-earth-gold font-medium">SHGs & FPOs Run VAS</span>
+          </div>
+          <div class="p-3 bg-white/95 rounded-xl border border-earth-sage/60 text-center">
+            <span class="text-xs font-bold text-earth-dark block">Market Ready</span>
+            <span class="text-[10px] text-earth-gold font-medium">Graded, Standardised & Packed</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Brand Story -->
+  <section id="story" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">Brand Story</span>
+          <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Farm-Made Means Farmer-Owned</h2>
+          <p class="text-sm text-slate-600 mt-4 leading-relaxed">
+            A farm-to-shelf brand for agri-commodities and fresh produce where value-added services are performed at the grassroots by SHGs and FPOs, keeping the margin where it is earned.
+          </p>
+
+          <div class="mt-6 p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <h4 class="text-xs font-bold text-forest-900 uppercase tracking-wider">Why It Exists</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              A farmer grows the crop, takes the weather and price risk, and often captures the smallest slice of what it finally sells for. The real money in agriculture is made after harvest: in grading, processing, packaging, branding and cold-chain. That value is almost always captured by aggregators and processors in towns, far from the farm. At the same time, fruits and vegetables are lost between farm and market for want of post-harvest handling and cold-chain. FarMade fixes both by moving value addition back to the farm and owning it through SHGs and FPOs.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-4">
+          <div class="h-64 rounded-2xl overflow-hidden shadow-sm border border-slate-200 relative">
+            <img src="assets/images/hero-farmade.jpg" alt="Farming Collective Packaging Fresh Harvest" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            <span class="absolute bottom-3 left-4 text-xs font-semibold text-white">SHG Collective Packaging Organic Harvest</span>
+          </div>
+          <div class="p-5 rounded-2xl bg-earth-sage/25 border border-earth-gold/30">
+            <span class="font-bold text-earth-dark text-sm">FarMade</span>
+            <p class="text-xs text-slate-700 mt-1">means produce finished on the farm, by the farm, not in a distant factory.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-earth-moss/10 border border-earth-moss/25">
+            <span class="font-bold text-earth-moss text-sm">Grassroots Value Addition</span>
+            <p class="text-xs text-slate-700 mt-1">The washing, grading, processing and packing that multiplies crop value happens right at the village level.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-earth-dark text-white border border-earth-moss">
+            <h4 class="font-serif italic text-base text-earth-sage">"Retaining the Full Harvest Dividend:"</h4>
+            <p class="text-xs text-slate-200 mt-2 leading-relaxed">
+              The value created by that work stays with the farming community that grew the produce. Rather than selling distress raw crops at the farmgate, communities capture the value multiplier.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Promise & Indicative Product Lines -->
+  <section id="promise" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">Promise</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">What FarMade Is</h2>
+        <p class="text-earth-moss text-sm mt-3 leading-relaxed">
+          FarMade does not just buy raw crop at the lowest gate price. It helps farming communities finish their own produce to market standard and sell it under a trusted brand, so the income from a tomato or a kilo of turmeric reflects the full work the community put into it, not just the raw harvest.
+        </p>
+        <div class="mt-4 inline-block p-3 rounded-xl bg-white border border-slate-200 text-xs text-slate-700">
+          <strong>Social enterprise:</strong> FarMade is a social enterprise, not a charity and not an extractive trader. Buyer payment funds the farmer fair return, grassroots-owned value-added services turn post-harvest value into community income, and donor or CSR support builds the processing and cold-chain backbone.
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-forest-900 mb-6 flex items-center gap-2">
+          <i data-lucide="sprout" class="w-5 h-5 text-brandOchre-600"></i>
+          Indicative Product Lines
+        </h3>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Fresh Vegetables & Fruits
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Turmeric (High Curcumin)
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Ginger (Fresh & Dried)
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Onion & Potato
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Indigenous Pulses & Lentils
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Millets & Supergrains
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Cleaned & Graded Staples
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Dried & Milled Goods
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Cold-Pressed Mustard Oil
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs font-semibold text-slate-800">
+            Packed Retail Products
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5-Stage Model -->
+  <section id="model" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">Model</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">How The Brand Works</h2>
+        <p class="text-earth-moss text-sm mt-3">The brand is designed as a social enterprise: commerce carries the mission, and the mission gives the commerce meaning.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+        
+        <div class="p-5 rounded-2xl bg-earth-sage/15 border border-earth-gold/25">
+          <div class="w-8 h-8 rounded-full bg-earth-dark text-earth-sage font-bold text-xs flex items-center justify-center mb-3">1</div>
+          <h4 class="font-bold text-sm text-earth-dark">Aggregate at Source</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Pool produce through FPOs and SHGs so small growers gain the strength and bargaining power of scale.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-earth-sage/15 border border-earth-gold/25">
+          <div class="w-8 h-8 rounded-full bg-earth-dark text-earth-sage font-bold text-xs flex items-center justify-center mb-3">2</div>
+          <h4 class="font-bold text-sm text-earth-dark">Add Value at Farm</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Sort, grade, clean, process and pack at grassroots collection points run by local producer groups.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-earth-sage/15 border border-earth-gold/25">
+          <div class="w-8 h-8 rounded-full bg-earth-moss text-earth-sage font-bold text-xs flex items-center justify-center mb-3">3</div>
+          <h4 class="font-bold text-sm text-earth-dark">Protect Produce</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Deploy modern post-harvest handling and cold-chain linkage to curtail spoilage and distress selling.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-earth-sage/15 border border-earth-gold/25">
+          <div class="w-8 h-8 rounded-full bg-earth-moss text-earth-sage font-bold text-xs flex items-center justify-center mb-3">4</div>
+          <h4 class="font-bold text-sm text-earth-dark">Brand, Trace & Sell</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Provide market standards, packaging and linkage for retail, modern trade, HoReCa and institutions.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-earth-sage/15 border border-earth-gold/25">
+          <div class="w-8 h-8 rounded-full bg-earth-gold text-white font-bold text-xs flex items-center justify-center mb-3">5</div>
+          <h4 class="font-bold text-sm text-earth-dark">Keep Value Home</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Route income from finishing and branding directly back to farming families and collectives.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Audience: Three Doors -->
+  <section id="audience" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">Audience</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Three Doors Into The Brand</h2>
+        <p class="text-earth-moss text-sm mt-3">Designed for consumers, institutional buyers and farming collectives.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-earth-sage/45 text-earth-dark border border-earth-gold/30 flex items-center justify-center mb-4">
+            <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">For Consumers</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Buy fresh vegetables, fruits and packed staples handled to quality standards and traceable to the farming cluster that produced them.
+          </p>
+        </div>
+
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center mb-4">
+            <i data-lucide="truck" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">For B2B & Institutions</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Access aggregated, graded and consistently packed supply for retail, modern trade, food service and exporters, with full traceability and CSR impact value.
+          </p>
+        </div>
+
+        <div class="shadcn-card bg-white p-8 rounded-3xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-900 flex items-center justify-center mb-4">
+            <i data-lucide="users" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">For Farmers & FPOs</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Pool produce, add value in your own village and sell under a brand that pays for the whole of your work, not only the raw harvest.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CSR & Donor Funding Stack -->
+  <section id="funding" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">CSR Deployment</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Where Your Funding Goes</h2>
+        <p class="text-earth-moss text-sm mt-3">Funding builds the bridge. The market keeps it moving.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mb-10">
+        
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandOchre-700 uppercase">Stack 01</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">FPO / SHG Formation</div>
+          <div class="text-xs text-slate-500 mt-1">Farmers organised into owning and bargaining collectives.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandOchre-700 uppercase">Stack 02</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Grassroots VAS Units</div>
+          <div class="text-xs text-slate-500 mt-1">Locally owned grading, processing and packing infrastructure.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandOchre-700 uppercase">Stack 03</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Cold-Chain Logistics</div>
+          <div class="text-xs text-slate-500 mt-1">Less spoilage and substantially higher sellable produce.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandOchre-700 uppercase">Stack 04</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Branding & Standards</div>
+          <div class="text-xs text-slate-500 mt-1">Access to premium modern trade and institutional markets.</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-brandOchre-700 uppercase">Stack 05</div>
+          <div class="font-bold text-sm text-forest-900 mt-1">Impact Verification</div>
+          <div class="text-xs text-slate-500 mt-1">An auditable farmer-income and post-harvest impact report.</div>
+        </div>
+
+      </div>
+
+      <!-- Value Capture Multiplier -->
+      <div class="p-6 rounded-2xl bg-earth-sage/35 border border-earth-gold/40 text-center max-w-3xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-earth-dark">The Value-Capture Multiplier</span>
+        <p class="text-xs text-earth-moss mt-1 leading-relaxed">
+          Ordinary farm support raises what a farmer earns on raw crop; FarMade moves the processing-and-packing margin itself into the community, permanently transferring a layer of the value chain to farming families.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Impact & SDG Alignment -->
+  <section id="impact" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">Auditable Outcomes</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">What Partners Can See And Report</h2>
+        <p class="text-earth-moss text-sm mt-3">Every partnership is designed around reportable livelihood and supply chain outcomes.</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 mb-12">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Beneficiary Reach</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Farmers Earning via Brand</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Active grower registry</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Income Uplift</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Average Income Growth</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Compared to APMC gate rate</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Infrastructure</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">FPOs/SHGs Running VAS</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Village grading units</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Loss Curtailment</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Post-Harvest Losses Cut</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Down by up to 25-30%</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Margin Retention</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">VAS Margin Retained Locally</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Audited financial flow</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Volume Output</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Produce Sold & Aggregated</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Metric tonnes tracked</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Inclusion Metric</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Women & Smallholders</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Over 70% participation</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500">Village Hubs</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Functioning Enterprises</div>
+          <div class="text-[11px] text-brandOchre-700 mt-1">Self-managed clusters</div>
+        </div>
+      </div>
+
+      <!-- SDG Mapping -->
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold text-slate-400 uppercase">SDG Alignment</span>
+          <div class="text-sm font-bold text-forest-900 mt-0.5">Primary: SDG 2 (Zero Hunger & Doubling Incomes) | Core: SDG 8 & SDG 12</div>
+          <div class="text-xs text-slate-500">Cross-cutting: SDG 1 (No Poverty), SDG 5 (Gender Equality), SDG 10 (Reduced Inequalities)</div>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-8 h-8 rounded-lg bg-amber-600 text-white font-bold flex items-center justify-center text-xs">2</span>
+          <span class="w-8 h-8 rounded-lg bg-rose-700 text-white font-bold flex items-center justify-center text-xs">8</span>
+          <span class="w-8 h-8 rounded-lg bg-amber-500 text-white font-bold flex items-center justify-center text-xs">12</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Trust: Why Kalpavriksh / FarMade -->
+  <section id="trust" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">Trust</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Why Kalpavriksh / FarMade</h2>
+        <p class="text-earth-moss text-sm mt-3">The delivery model is built for accountability, regional depth and proof, not just promotion.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Value Kept Where Earned</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Grassroots-owned value-added services are tracked so locally retained income can be verified and reported.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Full-Loop Delivery</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Kalpavriksh mobilises farmers and SHGs, FarMade handles standards, brand and market, the Basal ecosystem adds technology and verification, and Kalpavriksh Exim structures and reports.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Rooted in Produce Belts</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Deep operational presence and agri-commodity experience across Odisha, Chhattisgarh, Jharkhand, Bihar and Seven Sister states.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-forest-900">Built to Last</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            The model targets self-reliant farmer enterprises, not perpetual dependence.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Get Involved -->
+  <section id="contact" class="py-20 bg-earth-sage">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-earth-dark text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden border border-earth-moss">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-earth-gold">Get Involved</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            Good food, grown and finished by the people who deserve to profit from it.
+          </h2>
+          <p class="mt-4 text-sm text-earth-sage/90 leading-relaxed">
+            Buy fresh and packed produce you can trace. Source a supply chain you can stand behind. Or fund village-level enterprises that keep the value of a harvest where it belongs.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+            <a href="mailto:business@kalpavrikshfoundation.org?subject=FarMade%20Partnership" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-dark bg-earth-sage hover:bg-white transition flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-earth-gold"></i>
+              <span>business@kalpavrikshfoundation.org</span>
+            </a>
+            <a href="https://wa.me/917873112221?text=Hello%20Kalpavriksh,%20I%20am%20interested%20in%20FarMade" target="_blank" class="px-6 py-3 rounded-xl font-bold text-xs text-earth-sage bg-earth-moss hover:bg-earth-gold hover:text-white border border-earth-gold/40 transition flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-earth-sage"></i>
+              <span>+91 7873 11 2221 (WhatsApp)</span>
+            </a>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-earth-moss text-xs text-earth-sage/80 flex flex-wrap gap-4">
+            <span>Shop the range</span>
+            <span>•</span>
+            <span>Become a B2B buyer</span>
+            <span>•</span>
+            <span>Start a CSR agri partnership</span>
+            <span>•</span>
+            <span>Register your FPO / SHG</span>
+            <span>•</span>
+            <span>Request our impact deck</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="bg-earth-dark text-earth-sage/90 py-10 border-t border-earth-moss">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div>
+        <strong>FarMade</strong> · Farm-made, not factory-made. Owned by the hands that grow it.
+        <div class="text-slate-500 mt-0.5">A Kalpavriksh brand · part of the Basal Initiatives ecosystem</div>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="index.html" class="hover:text-white">Kalpavriksh Home</a>
+        <a href="yarnabhusan.html" class="hover:text-white">YarnAbhusan</a>
+        <a href="waste.html" class="hover:text-white">Waste</a>
+        <a href="wash.html" class="hover:text-white">WASH</a>
+        <a href="sustainable-livelihood-centres.html" class="hover:text-white">Livelihood Centres</a>
+        <a href="swasthvriksh.html" class="hover:text-white">SwasthVriksh</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

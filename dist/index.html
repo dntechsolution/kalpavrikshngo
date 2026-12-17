@@ -1,0 +1,2010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalpavriksh | Social Development & CSR Implementation Wing</title>
+  <meta name="description" content="Kalpavriksh is the Social Development and CSR Implementation Wing of Basal Initiative Pvt. Ltd., working with rural, tribal and marginalised communities across Eastern and North-East India.">
+  
+  <!-- Favicon / Logo -->
+  <link rel="icon" type="image/jpeg" href="assets/images/kalpavriksh-logo.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            earth: {
+              dark: '#28301C',
+              moss: '#323D25',
+              gold: '#9A7E3B',
+              sage: '#D2CF9A',
+            },
+            forest: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#9A7E3B',
+              600: '#323D25',
+              700: '#323D25',
+              800: '#323D25',
+              900: '#28301C',
+              950: '#28301C',
+            },
+            brandTeal: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandRust: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandOchre: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#9A7E3B',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandBlue: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandLime: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-earth-sage text-earth-dark antialiased font-sans selection:bg-earth-sage/40 selection:text-earth-dark">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-earth-dark text-earth-sage py-2 sm:py-2.5 px-3 sm:px-6 border-b border-earth-moss">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 sm:gap-4 text-center sm:text-left">
+      <!-- Identity Tag -->
+      <div class="flex items-center justify-center sm:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-earth-gold animate-pulse shrink-0"></span>
+        <span class="font-medium text-[11px] sm:text-xs text-earth-sage tracking-wide">
+          <span class="hidden md:inline">Social Development & CSR Implementation Wing of Basal Initiative Pvt. Ltd.</span>
+          <span class="md:hidden">Social Development & CSR Wing · Basal Initiative</span>
+        </span>
+      </div>
+      <!-- Contact Info -->
+      <div class="flex items-center justify-center gap-2.5 sm:gap-4 text-[11px] sm:text-xs text-earth-sage/90">
+        <a href="mailto:business@kalpavrikshfoundation.org" class="hover:text-white transition-colors flex items-center gap-1.5 text-earth-sage">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span class="hidden xs:inline">business@kalpavrikshfoundation.org</span>
+          <span class="xs:hidden">Email Desk</span>
+        </a>
+        <span class="text-earth-moss select-none">|</span>
+        <a href="https://wa.me/917873112221" target="_blank" class="hover:text-white transition-colors flex items-center gap-1 text-earth-sage font-semibold">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span>+91 7873 11 2221</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="sticky top-0 z-50 navbar-glass shadow-sm transition-all duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Sustainable Development Foundation Logo" class="h-14 w-auto object-contain mix-blend-multiply transition duration-200 group-hover:scale-105">
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-1">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-sm font-semibold text-forest-900 bg-forest-50/80">Home</a>
+          <a href="#about" class="px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition">About</a>
+
+          <!-- Brands Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition focus:outline-none">
+              <span>Brands</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-earth-moss transition-transform duration-200 group-hover:rotate-180"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-80 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="yarnabhusan.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item">
+                <div class="w-10 h-10 rounded-lg bg-brandRust-50 text-brandRust-500 flex items-center justify-center shrink-0 border border-brandRust-100 group-hover/item:bg-brandRust-500 group-hover/item:text-white transition">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandRust-600">YarnAbhusan</div>
+                  <div class="text-xs text-slate-500 line-clamp-2">Handlooms, handicrafts, weaver dignity & artisan provenance.</div>
+                </div>
+              </a>
+              <a href="farmade.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-500 flex items-center justify-center shrink-0 border border-brandOchre-100 group-hover/item:bg-brandOchre-500 group-hover/item:text-white transition">
+                  <i data-lucide="apple" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandOchre-600">FarMade</div>
+                  <div class="text-xs text-slate-500 line-clamp-2">Agri-commodities & fresh produce with village-level value addition.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Core Initiatives Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition focus:outline-none">
+              <span>Core Initiatives</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-earth-moss transition-transform duration-200 group-hover:rotate-180"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-96 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="waste.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item">
+                <div class="w-10 h-10 rounded-lg bg-brandLime-50 text-brandLime-500 flex items-center justify-center shrink-0 border border-brandLime-100 group-hover/item:bg-brandLime-500 group-hover/item:text-white transition">
+                  <i data-lucide="recycle" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandLime-600">Waste (4Rs Loop)</div>
+                  <div class="text-xs text-slate-500 line-clamp-2">Circular waste systems: Reduce, Reuse, Recycle & Recover in villages.</div>
+                </div>
+              </a>
+              <a href="wash.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandTeal-50 text-brandTeal-500 flex items-center justify-center shrink-0 border border-brandTeal-100 group-hover/item:bg-brandTeal-500 group-hover/item:text-white transition">
+                  <i data-lucide="droplets" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandTeal-600">WASH</div>
+                  <div class="text-xs text-slate-500 line-clamp-2">Enduring water, sanitation, hygiene behaviour & community upkeep.</div>
+                </div>
+              </a>
+              <a href="sustainable-livelihood-centres.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center shrink-0 border border-brandOchre-100 group-hover/item:bg-brandOchre-500 group-hover/item:text-white transition">
+                  <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandOchre-700">Sustainable Livelihood Centres</div>
+                  <div class="text-xs text-slate-500 line-clamp-2">Local skills, local enterprise, finance & market linkage in clusters.</div>
+                </div>
+              </a>
+              <a href="swasthvriksh.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandBlue-50 text-brandBlue-500 flex items-center justify-center shrink-0 border border-brandBlue-100 group-hover/item:bg-brandBlue-500 group-hover/item:text-white transition">
+                  <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandBlue-600">SwasthVriksh Clinic</div>
+                  <div class="text-xs text-slate-500 line-clamp-2">Doorstep clinic, diagnostics & Swasth Prahari community care.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <a href="#programs" class="px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition">Programs</a>
+          <a href="#impact" class="px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition">Impact & SDGs</a>
+          <a href="#contact" class="px-3 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition">Contact</a>
+        </nav>
+
+        <!-- Right Action Button -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#contact" class="open-partner-modal inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm text-white bg-forest-900 hover:bg-forest-800 active:scale-95 transition shadow-sm border border-forest-800">
+            <span>Partner With Us</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <div class="lg:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="p-2.5 rounded-xl text-slate-700 hover:text-forest-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-forest-800 transition">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Pop-Type Mobile Navigation Menu Modal -->
+  <div id="mobile-menu" class="mobile-pop-overlay lg:hidden">
+    <div class="mobile-pop-card flex flex-col max-h-[88vh]">
+      
+      <!-- Pop Card Header -->
+      <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50/70 shrink-0">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-10 w-auto object-contain">
+        </a>
+        <button id="mobile-menu-close" type="button" aria-label="Close menu" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 active:scale-95 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Scrollable Navigation Items -->
+      <div class="flex-1 overflow-y-auto px-5 py-3 space-y-3">
+        
+        <!-- Quick Nav -->
+        <div class="space-y-1">
+          <a href="index.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-bold text-forest-900 bg-forest-50/90 border border-forest-100/80 transition">
+            <span class="flex items-center gap-3">
+              <i data-lucide="home" class="w-4 h-4 text-forest-700"></i>
+              <span>Home</span>
+            </span>
+            <span class="text-[10px] uppercase tracking-wider font-extrabold text-forest-600 bg-white px-2 py-0.5 rounded-full border border-forest-200">Active</span>
+          </a>
+          <a href="index.html#about" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="info" class="w-4 h-4 text-slate-400"></i>
+            <span>About Kalpavriksh</span>
+          </a>
+          <a href="index.html#programs" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="compass" class="w-4 h-4 text-slate-400"></i>
+            <span>Programs & 6 Pillars</span>
+          </a>
+          <a href="index.html#impact" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="bar-chart-3" class="w-4 h-4 text-slate-400"></i>
+            <span>Impact & 10 SDGs</span>
+          </a>
+        </div>
+
+        <!-- Social Enterprise Brands -->
+        <div class="pt-2 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3.5 mb-1.5 flex items-center justify-between">
+            <span>Enterprise Brands</span>
+            <span class="text-[10px] bg-brandRust-50 text-brandRust-600 px-1.5 py-0.5 rounded font-medium">2 Verticals</span>
+          </div>
+          <div class="space-y-1">
+            <a href="yarnabhusan.html" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-brandRust-50/60 border border-transparent hover:border-brandRust-100 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brandRust-50 text-brandRust-500 flex items-center justify-center shrink-0 border border-brandRust-100">
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-xs text-slate-900 group-hover:text-brandRust-600">YarnAbhusan</div>
+                  <div class="text-[11px] text-slate-500">Handlooms, weavers & artisan dignity</div>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 group-hover:text-brandRust-500 group-hover:translate-x-0.5 transition"></i>
+            </a>
+
+            <a href="farmade.html" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-brandOchre-50/60 border border-transparent hover:border-brandOchre-100 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="apple" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-xs text-slate-900 group-hover:text-brandOchre-700">FarMade</div>
+                  <div class="text-[11px] text-slate-500">Farm-to-shelf agri & fresh produce</div>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 group-hover:text-brandOchre-600 group-hover:translate-x-0.5 transition"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- High-Impact Core Initiatives -->
+        <div class="pt-2 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3.5 mb-1.5 flex items-center justify-between">
+            <span>Core Initiatives</span>
+            <span class="text-[10px] bg-brandTeal-50 text-brandTeal-700 px-1.5 py-0.5 rounded font-medium">4 Verticals</span>
+          </div>
+          <div class="space-y-1">
+            <a href="waste.html" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-brandLime-50/60 border border-transparent hover:border-brandLime-100 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brandLime-50 text-brandLime-600 flex items-center justify-center shrink-0 border border-brandLime-100">
+                  <i data-lucide="recycle" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-xs text-slate-900 group-hover:text-brandLime-700">Waste (4Rs Loop)</div>
+                  <div class="text-[11px] text-slate-500">Decentralized village circular economy</div>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 group-hover:text-brandLime-600 group-hover:translate-x-0.5 transition"></i>
+            </a>
+
+            <a href="wash.html" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-brandTeal-50/60 border border-transparent hover:border-brandTeal-100 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brandTeal-50 text-brandTeal-600 flex items-center justify-center shrink-0 border border-brandTeal-100">
+                  <i data-lucide="droplets" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-xs text-slate-900 group-hover:text-brandTeal-700">WASH Systems</div>
+                  <div class="text-[11px] text-slate-500">Durable water, sanitation & hygiene</div>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 group-hover:text-brandTeal-600 group-hover:translate-x-0.5 transition"></i>
+            </a>
+
+            <a href="sustainable-livelihood-centres.html" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-brandOchre-50/60 border border-transparent hover:border-brandOchre-100 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="briefcase" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-xs text-slate-900 group-hover:text-brandOchre-700">Sustainable Livelihood Centres</div>
+                  <div class="text-[11px] text-slate-500">Local skills, enterprise & market linkage</div>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 group-hover:text-brandOchre-600 group-hover:translate-x-0.5 transition"></i>
+            </a>
+
+            <a href="swasthvriksh.html" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-brandBlue-50/60 border border-transparent hover:border-brandBlue-100 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brandBlue-50 text-brandBlue-600 flex items-center justify-center shrink-0 border border-brandBlue-100">
+                  <i data-lucide="heart-pulse" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-xs text-slate-900 group-hover:text-brandBlue-700">SwasthVriksh Clinic</div>
+                  <div class="text-[11px] text-slate-500">Doorstep care & Swasth Prahari team</div>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 group-hover:text-brandBlue-600 group-hover:translate-x-0.5 transition"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Additional Links -->
+        <div class="pt-2 border-t border-slate-100 space-y-1">
+          <a href="index.html#footprint" class="flex items-center gap-3 px-3.5 py-1.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Footprint (12 States & North-East)</span>
+          </a>
+          <a href="index.html#team" class="flex items-center gap-3 px-3.5 py-1.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="users" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Leadership & Governance</span>
+          </a>
+          <a href="index.html#legal" class="flex items-center gap-3 px-3.5 py-1.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Statutory Details (80G & 12AA)</span>
+          </a>
+          <a href="index.html#contact" class="flex items-center gap-3 px-3.5 py-1.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="mail" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Contact Desk</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Pop Card Footer Actions -->
+      <div class="p-4 border-t border-slate-100 bg-slate-50/80 space-y-2.5 shrink-0">
+        <button type="button" class="open-partner-modal w-full py-2.5 rounded-xl font-bold text-sm text-center text-white bg-forest-900 hover:bg-forest-800 active:scale-[0.98] transition shadow flex items-center justify-center gap-2">
+          <span>Partner With Us / CSR Inquiry</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <a href="https://wa.me/917873112221" target="_blank" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-green-50 text-green-700 hover:bg-green-100 font-semibold border border-green-200 transition">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-green-600"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="tel:+917873112221" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-slate-700 hover:bg-slate-100 font-semibold border border-slate-200 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-500"></i>
+            <span>Call Desk</span>
+          </a>
+        </div>
+
+        <div class="text-center text-[11px] text-slate-400 truncate pt-0.5">
+          business@kalpavrikshfoundation.org
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="relative bg-earth-dark pt-16 pb-24 border-b border-earth-sage/40 overflow-hidden bg-cover bg-center" style="background-image: url('assets/images/hero-kalpavriksh.jpg');">
+    <!-- Gradient Overlay for Contrast & Readability -->
+    <div class="absolute inset-0 bg-gradient-to-r from-earth-sage/95 via-earth-sage/85 to-earth-sage/75 backdrop-blur-[1px]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Top Pill Tag -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 border border-earth-gold/40 text-earth-dark shadow-sm text-xs font-semibold mb-6">
+        <span class="w-2 h-2 rounded-full bg-earth-gold"></span>
+        <span>Kalpavriksh · CSR & Social Development Implementation Wing</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-earth-dark leading-[1.15]">
+            Rooted in communities. <br>
+            <span class="text-earth-moss font-serif italic underline decoration-earth-gold/70 decoration-2 underline-offset-4">Growing resilience.</span>
+          </h1>
+          
+          <p class="mt-6 text-lg text-earth-moss leading-relaxed font-normal">
+            Kalpavriksh is the Social Development and CSR Implementation Wing of Basal Initiative Pvt. Ltd., working with rural, tribal and marginalised communities across Eastern and North-East India to strengthen food security, livelihoods, water access, natural resources and grassroots governance.
+          </p>
+
+          <!-- Geography Chips -->
+          <div class="mt-6 flex flex-wrap gap-2 items-center">
+            <span class="text-xs font-semibold text-earth-moss uppercase tracking-wider mr-1">Focus Regions:</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-white/90 border border-earth-sage/60 text-earth-dark">Odisha</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-white/90 border border-earth-sage/60 text-earth-dark">Chhattisgarh</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-white/90 border border-earth-sage/60 text-earth-dark">Jharkhand</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-white/90 border border-earth-sage/60 text-earth-dark">Bihar</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-white/90 border border-earth-sage/60 text-earth-dark">West Bengal</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-earth-dark text-earth-sage font-semibold border border-earth-moss">North-East India (7 States)</span>
+          </div>
+
+          <!-- CTAs -->
+          <div class="mt-8 flex flex-wrap gap-4 items-center">
+            <a href="#work" class="px-6 py-3.5 rounded-xl font-bold text-sm text-earth-sage bg-earth-dark hover:bg-earth-moss transition shadow-md border border-earth-moss flex items-center gap-2">
+              <span>Explore Our Work</span>
+              <i data-lucide="arrow-down-right" class="w-4 h-4 text-earth-gold"></i>
+            </a>
+            <a href="#contact" class="px-6 py-3.5 rounded-xl font-bold text-sm text-earth-dark bg-white hover:bg-earth-sage/20 border border-earth-gold/40 transition shadow-sm flex items-center gap-2">
+              <span>Partner With Us</span>
+            </a>
+            <a href="https://basalinitiatives.in" target="_blank" class="px-4 py-3.5 text-xs font-medium text-earth-moss hover:text-earth-dark flex items-center gap-1">
+              <span>Basal Ecosystem</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Highlights Box -->
+        <div class="lg:col-span-5">
+          <div class="bg-gradient-to-br from-earth-dark to-earth-moss text-white rounded-3xl p-8 shadow-2xl border border-earth-gold/30 relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-48 h-48 bg-earth-gold/15 rounded-full blur-2xl pointer-events-none"></div>
+            
+            <div class="flex items-center justify-between pb-6 border-b border-earth-moss">
+              <div>
+                <span class="text-xs font-semibold text-earth-sage uppercase tracking-widest">Impact at Scale</span>
+                <h3 class="text-xl font-bold text-white mt-0.5">Two Decades of Trust</h3>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-earth-sage/20 text-earth-sage border border-earth-gold/40">Since 2004</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-6 mt-6">
+              <div class="bg-earth-moss/75 rounded-2xl p-4 border border-earth-gold/25">
+                <div class="text-3xl sm:text-4xl font-extrabold text-white">1 Mn+</div>
+                <div class="text-xs text-earth-sage mt-1 font-medium">Individuals Reached</div>
+                <div class="text-[10px] text-earth-gold mt-1 font-semibold">Across 12 States</div>
+              </div>
+              <div class="bg-earth-moss/75 rounded-2xl p-4 border border-earth-gold/25">
+                <div class="text-3xl sm:text-4xl font-extrabold text-earth-sage">1,500+</div>
+                <div class="text-xs text-earth-sage/90 mt-1 font-medium">Village Organisations</div>
+                <div class="text-[10px] text-slate-300 mt-1">SHGs, FPOs & Hubs</div>
+              </div>
+              <div class="bg-earth-moss/75 rounded-2xl p-4 border border-earth-gold/25">
+                <div class="text-3xl sm:text-4xl font-extrabold text-earth-gold">70%</div>
+                <div class="text-xs text-earth-sage/90 mt-1 font-medium">ST / SC Participation</div>
+                <div class="text-[10px] text-slate-300 mt-1">Marginalised first</div>
+              </div>
+              <div class="bg-earth-moss/75 rounded-2xl p-4 border border-earth-gold/25">
+                <div class="text-3xl sm:text-4xl font-extrabold text-earth-sage">20+</div>
+                <div class="text-xs text-earth-sage/90 mt-1 font-medium">Years of Service</div>
+                <div class="text-[10px] text-slate-300 mt-1">Founded 2004-2005</div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-earth-moss flex items-center justify-between text-xs text-earth-sage">
+              <span class="flex items-center gap-1.5">
+                <i data-lucide="shield-check" class="w-4 h-4 text-earth-gold"></i>
+                12AA & 80G Certified Society
+              </span>
+              <a href="#legal" class="text-earth-sage hover:text-white font-semibold underline underline-offset-2">View Statutory</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Profile & Organisation At A Glance -->
+  <section class="py-16 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Profile</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Organisation At A Glance</h2>
+        <p class="text-earth-moss text-sm mt-2">Institutional structure, registration identity, and core thematic mandate.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl">
+          <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-900 flex items-center justify-center mb-4 border border-forest-100">
+            <i data-lucide="building" class="w-5 h-5"></i>
+          </div>
+          <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Name & Legal Identity</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Kalpavriksh</div>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Social Development & CSR Implementation Wing of Basal Initiative Pvt. Ltd. Registered under the Societies Registration Act XXI of 1860.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl">
+          <div class="w-10 h-10 rounded-xl bg-brandTeal-50 text-brandTeal-600 flex items-center justify-center mb-4 border border-brandTeal-100">
+            <i data-lucide="calendar" class="w-5 h-5"></i>
+          </div>
+          <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Established & Heritage</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">2004 - 2005</div>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Founded with watershed and natural resource interventions in Odisha's tribal heartland; now working across 12 states over 20+ years.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl">
+          <div class="w-10 h-10 rounded-xl bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center mb-4 border border-brandOchre-100">
+            <i data-lucide="layers" class="w-5 h-5"></i>
+          </div>
+          <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Focus Sectors</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Holistic Development</div>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Food Security, Natural Resource Management, Water Access, Farm & Non-Farm Livelihoods, and Grassroots Governance.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl">
+          <div class="w-10 h-10 rounded-xl bg-brandBlue-50 text-brandBlue-600 flex items-center justify-center mb-4 border border-brandBlue-100">
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+          </div>
+          <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Geography</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Eastern India & North-East</div>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Odisha, Chhattisgarh, Jharkhand, Bihar, West Bengal, and the Seven Sister States of North-East India.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl">
+          <div class="w-10 h-10 rounded-xl bg-brandLime-50 text-brandLime-600 flex items-center justify-center mb-4 border border-brandLime-100">
+            <i data-lucide="users" class="w-5 h-5"></i>
+          </div>
+          <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Grassroots Reach</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">1 Million+ Individuals</div>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Mobilised through 1,500+ Village Organisations, SHGs, and Farmer Producer Organisations, with 70% ST/SC participation.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl">
+          <div class="w-10 h-10 rounded-xl bg-brandRust-50 text-brandRust-600 flex items-center justify-center mb-4 border border-brandRust-100">
+            <i data-lucide="mail-check" class="w-5 h-5"></i>
+          </div>
+          <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Institutional Desk</div>
+          <div class="text-lg font-bold text-forest-900 mt-1">Contact Details</div>
+          <div class="text-xs text-slate-600 mt-2 space-y-1">
+            <div class="font-medium text-slate-800">business@kalpavrikshfoundation.org</div>
+            <div>Phulbani, Kandhamal, Odisha - 762001</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Legal and Registration Details Section -->
+  <section id="legal" class="py-16 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200">
+        <div class="flex flex-col md:flex-row md:items-center justify-between pb-6 border-b border-slate-100 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Verified Statutory Details</span>
+            <h3 class="text-2xl font-extrabold text-forest-900 mt-2">Legal and Registration Credentials</h3>
+            <p class="text-xs text-slate-500 mt-1">Fully documented statutory filings from Kalpavriksh registration, PAN, TAN, 12AA, and 80G records.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-green-50 text-green-700 border border-green-200">
+              <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+              Verified 80G & 12AA
+            </span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+          
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="text-xs text-slate-400 font-semibold uppercase">Legal Status & Act</div>
+            <div class="text-sm font-bold text-forest-900 mt-1">Registered Society</div>
+            <div class="text-xs text-slate-600 mt-0.5">Societies Registration Act XXI of 1860</div>
+            <div class="mt-3 text-xs font-mono font-semibold text-slate-700 bg-white p-2 rounded border border-slate-200">
+              Reg: 21840/18 of 2004-2005
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="text-xs text-slate-400 font-semibold uppercase">Tax Identifiers</div>
+            <div class="text-sm font-bold text-forest-900 mt-1">PAN & TAN Validated</div>
+            <div class="text-xs text-slate-600 mt-0.5">Statutory IT Compliance</div>
+            <div class="mt-3 text-xs font-mono font-semibold text-slate-700 bg-white p-2 rounded border border-slate-200 flex justify-between">
+              <span>PAN: AAATK3742L</span>
+              <span class="text-slate-400">|</span>
+              <span>TAN: BBNK00605D</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="text-xs text-slate-400 font-semibold uppercase">Income Tax Exemption</div>
+            <div class="text-sm font-bold text-forest-900 mt-1">12AA Registration</div>
+            <div class="text-xs text-slate-600 mt-0.5">Dated 16.01.2007</div>
+            <div class="mt-3 text-xs font-mono font-semibold text-slate-700 bg-white p-2 rounded border border-slate-200">
+              No. 63/2006-07
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="text-xs text-slate-400 font-semibold uppercase">CSR & Donor Exemption</div>
+            <div class="text-sm font-bold text-forest-900 mt-1">80G Approval</div>
+            <div class="text-xs text-slate-600 mt-0.5">50% Tax Deduction for Donors</div>
+            <div class="mt-3 text-xs font-mono font-semibold text-slate-700 bg-white p-2 rounded border border-slate-200 truncate" title="ITO(Tech.)/80G-77/2006-07">
+              ITO(Tech.)/80G-77/2006-07
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-slate-100 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-2">
+          <div><strong class="text-slate-700">Registered Office:</strong> Phulbani, Kandhamal, Odisha - 762001</div>
+          <div class="text-brandTeal-700 font-medium">Due diligence dossiers & audit statements available on request</div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Brands Section (YarnAbhusan & FarMade) -->
+  <section id="brands" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Social Enterprises</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Kalpavriksh Brands</h2>
+        <p class="text-earth-moss text-sm mt-3 leading-relaxed">
+          Two social-enterprise brands convert grassroots skill into market access, fair income and reportable CSR impact.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- YarnAbhusan Card -->
+        <div class="shadcn-card bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 flex flex-col justify-between relative overflow-hidden group">
+          <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-brandRust-500 to-amber-500"></div>
+          
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-100">
+                Weaver & Artisan Brand
+              </span>
+              <div class="flex gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 8</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 5</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 1</span>
+              </div>
+            </div>
+
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-forest-900 mt-4 group-hover:text-brandRust-600 transition">
+              YarnAbhusan
+            </h3>
+            
+            <p class="text-sm font-serif italic text-slate-600 mt-1">
+              "Where thread becomes adornment, and weaving becomes dignity."
+            </p>
+
+            <div class="h-44 w-full rounded-2xl overflow-hidden my-4 relative">
+              <img src="assets/images/hero-yarnabhusan.jpg" alt="YarnAbhusan Handloom Weaving" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2.5 left-3 text-[11px] font-semibold text-white/90 drop-shadow">Weaver & Artisan Clusters · Sambalpuri Ikat</span>
+            </div>
+
+            <p class="mt-4 text-xs text-slate-600 leading-relaxed">
+              YarnAbhusan brings the handlooms and handicrafts of Eastern India and the Northeast to buyers who value provenance, fair pricing and the hands behind every piece. Authentic handmade textiles and crafts with verified origin, maker-centred storytelling, design support and fair terms for artisans.
+            </p>
+
+            <div class="mt-6 p-4 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-600">
+              <div class="font-semibold text-slate-800 mb-1">Key Product Lines:</div>
+              Sambalpuri & Bomkai ikat, Kotpad natural-dye weaves, Tussar silk, Berhampuri & Habaspuri textiles, Pipili applique, Dhokra metal craft, Pattachitra, and Cane-and-bamboo crafts.
+            </div>
+
+            <div class="mt-6 flex flex-wrap gap-2 text-[11px] font-medium text-slate-600">
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Fair Income</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Full Provenance</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Community Owned</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Market Ready</span>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-brandRust-600">Wear the story.</span>
+            <a href="yarnabhusan.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-earth-dark hover:bg-earth-moss transition shadow-sm">
+              <span>Explore YarnAbhusan</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- FarMade Card -->
+        <div class="shadcn-card bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 flex flex-col justify-between relative overflow-hidden group">
+          <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-brandOchre-500 to-emerald-500"></div>
+          
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-brandOchre-700 bg-brandOchre-50 px-3 py-1 rounded-full border border-brandOchre-200">
+                Agri-Commodities & Fresh Produce
+              </span>
+              <div class="flex gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 2</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 8</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 12</span>
+              </div>
+            </div>
+
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-forest-900 mt-4 group-hover:text-brandOchre-600 transition">
+              FarMade
+            </h3>
+            
+            <p class="text-sm font-serif italic text-slate-600 mt-1">
+              "Farm-made, not factory-made. Owned by the hands that grow it."
+            </p>
+
+            <div class="h-44 w-full rounded-2xl overflow-hidden my-4 relative">
+              <img src="assets/images/hero-farmade.jpg" alt="FarMade Agriculture Produce" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2.5 left-3 text-[11px] font-semibold text-white/90 drop-shadow">Village Post-Harvest VAS · Organic Produce</span>
+            </div>
+
+            <p class="mt-4 text-xs text-slate-600 leading-relaxed">
+              FarMade brings agri-commodities, fresh vegetables and fruits from local farms to the shelf, with sorting, grading, processing and packing owned at village level. A farm-to-shelf brand where value-added services are performed by SHGs and FPOs, keeping more margin with farming communities.
+            </p>
+
+            <div class="mt-6 p-4 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-600">
+              <div class="font-semibold text-slate-800 mb-1">Key Product Lines:</div>
+              Fresh vegetables & fruits, Turmeric, Ginger, Onion, Potato, Pulses, Millets, Cleaned and graded staples, and village-packed retail produce.
+            </div>
+
+            <div class="mt-6 flex flex-wrap gap-2 text-[11px] font-medium text-slate-600">
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Farmer Owned</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Grassroots VAS</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Traceable Supply</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100">Cold-chain Linked</span>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-brandOchre-700">Keep value at the farm.</span>
+            <a href="farmade.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition shadow-sm">
+              <span>Explore FarMade</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Core Initiatives (Waste, WASH, Sustainable Livelihood Centres, SwasthVriksh) -->
+  <section id="initiatives" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Proof-Driven Verticals</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Core Initiatives Built For Proof</h2>
+        <p class="text-earth-moss text-sm mt-3 leading-relaxed">
+          Waste, WASH, Sustainable Livelihood Centres and SwasthVriksh Clinic turn CSR and donor support into community-owned systems, durable livelihoods, doorstep healthcare and measurable outcomes.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Waste Vertical -->
+        <div class="shadcn-card bg-white rounded-3xl p-8 border border-slate-200 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-brandLime-50 text-brandLime-600 flex items-center justify-center mb-4 border border-brandLime-200 group-hover:bg-brandLime-500 group-hover:text-white transition">
+              <i data-lucide="recycle" class="w-6 h-6"></i>
+            </div>
+
+            <div class="h-40 w-full rounded-2xl overflow-hidden mb-4 relative">
+              <img src="assets/images/hero-waste.jpg" alt="Waste Circular Loop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2 left-3 text-[11px] font-semibold text-white/90 drop-shadow">4Rs Circular Village Model</span>
+            </div>
+
+            <div class="text-xs font-bold uppercase tracking-wider text-brandLime-600">Reduce, Reuse, Recycle, Recover</div>
+            <h3 class="text-2xl font-extrabold text-forest-900 mt-2">Waste</h3>
+            
+            <p class="text-sm font-serif italic text-slate-500 mt-1">
+              "Waste is not the problem. Wasted waste is."
+            </p>
+
+            <p class="text-xs text-slate-600 mt-4 leading-relaxed">
+              Kalpavriksh builds circular waste systems where they must work: in villages, wards and households across Eastern India and the Northeast. Combining source segregation, MRFs, composting, and biogas with SBM 2.0 and Mission LiFE.
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 12</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 6</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 7</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 13</span>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <a href="waste.html" class="w-full py-2.5 rounded-xl font-bold text-xs text-center text-forest-900 bg-slate-100 hover:bg-forest-900 hover:text-white transition block">
+              Partner with the Loop →
+            </a>
+          </div>
+        </div>
+
+        <!-- WASH Vertical -->
+        <div class="shadcn-card bg-white rounded-3xl p-8 border border-slate-200 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-brandTeal-50 text-brandTeal-600 flex items-center justify-center mb-4 border border-brandTeal-200 group-hover:bg-brandTeal-500 group-hover:text-white transition">
+              <i data-lucide="droplet" class="w-6 h-6"></i>
+            </div>
+
+            <div class="h-40 w-full rounded-2xl overflow-hidden mb-4 relative">
+              <img src="assets/images/hero-wash.jpg" alt="WASH Clean Water" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2 left-3 text-[11px] font-semibold text-white/90 drop-shadow">Safe Water & Sanitation</span>
+            </div>
+
+            <div class="text-xs font-bold uppercase tracking-wider text-brandTeal-600">Water, Sanitation & Hygiene</div>
+            <h3 class="text-2xl font-extrabold text-forest-900 mt-2">WASH</h3>
+            
+            <p class="text-sm font-serif italic text-slate-500 mt-1">
+              "A tap was installed. A toilet was built. But did the habit stay?"
+            </p>
+
+            <p class="text-xs text-slate-600 mt-4 leading-relaxed">
+              Kalpavriksh makes WASH stick by combining infrastructure, behaviour change, community ownership, upkeep and proof that the change endured. Convergence with Jal Jeevan Mission, SBM, and school health norms.
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 6</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 3</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 5</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 11</span>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <a href="wash.html" class="w-full py-2.5 rounded-xl font-bold text-xs text-center text-forest-900 bg-slate-100 hover:bg-forest-900 hover:text-white transition block">
+              Bring Lasting WASH to Communities →
+            </a>
+          </div>
+        </div>
+
+        <!-- Sustainable Livelihood Centres Vertical -->
+        <div class="shadcn-card bg-white rounded-3xl p-8 border border-slate-200 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center mb-4 border border-brandOchre-200 group-hover:bg-brandOchre-500 group-hover:text-white transition">
+              <i data-lucide="briefcase" class="w-6 h-6"></i>
+            </div>
+
+            <div class="h-40 w-full rounded-2xl overflow-hidden mb-4 relative">
+              <img src="assets/images/hero-slc.jpg" alt="Sustainable Livelihood Centres" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2 left-3 text-[11px] font-semibold text-white/90 drop-shadow">Cluster Livelihood Hub</span>
+            </div>
+
+            <div class="text-xs font-bold uppercase tracking-wider text-brandOchre-700">Village Cluster Enterprise</div>
+            <h3 class="text-2xl font-extrabold text-forest-900 mt-2">Sustainable Livelihood Centres</h3>
+            
+            <p class="text-sm font-serif italic text-slate-500 mt-1">
+              "Local skills. Local enterprise. Lasting income."
+            </p>
+
+            <p class="text-xs text-slate-600 mt-4 leading-relaxed">
+              One place in a village cluster where people learn a practical skill, start or grow an activity across farm, allied, craft, water-based and forest produce sectors, and connect with buyers, banks and government schemes.
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 1</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 5</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 8</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 10</span>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <a href="sustainable-livelihood-centres.html" class="w-full py-2.5 rounded-xl font-bold text-xs text-center text-forest-900 bg-slate-100 hover:bg-forest-900 hover:text-white transition block">
+              Explore Sustainable Livelihood Centres →
+            </a>
+          </div>
+        </div>
+
+        <!-- SwasthVriksh Clinic Vertical -->
+        <div class="shadcn-card bg-white rounded-3xl p-8 border border-slate-200 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-brandBlue-50 text-brandBlue-600 flex items-center justify-center border border-brandBlue-200 group-hover:bg-brandBlue-500 group-hover:text-white transition">
+                <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+              </div>
+              <img src="assets/images/swasthvriksh-logo.jpg" alt="SwasthVriksh Logo" class="h-10 w-auto object-contain rounded-lg border border-slate-100 p-0.5 bg-white">
+            </div>
+
+            <div class="h-40 w-full rounded-2xl overflow-hidden mb-4 relative">
+              <img src="assets/images/hero-swasthvriksh.jpg" alt="SwasthVriksh Clinic & Diagnostic Centre" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2 left-3 text-[11px] font-semibold text-white/90 drop-shadow">Barefoot Swasth Prahari & Diagnostics</span>
+            </div>
+
+            <div class="text-xs font-bold uppercase tracking-wider text-brandBlue-600">Clinic & Diagnostic Centre</div>
+            <h3 class="text-2xl font-extrabold text-forest-900 mt-2">SwasthVriksh</h3>
+            
+            <p class="text-sm font-serif italic text-slate-500 mt-1">
+              "Care at Your Doorstep"
+            </p>
+
+            <p class="text-xs text-slate-600 mt-4 leading-relaxed">
+              Consultation, diagnostic tests, NCD screening and health guidance close to your village, supported by our barefoot team, the Swasth Prahari, with connected doctor and hospital referrals.
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 3</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 5</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 10</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">SDG 11</span>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <a href="swasthvriksh.html" class="w-full py-2.5 rounded-xl font-bold text-xs text-center text-forest-900 bg-slate-100 hover:bg-forest-900 hover:text-white transition block">
+              Visit SwasthVriksh Clinic →
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Kalpavriksh Section -->
+  <section id="about" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">About Kalpavriksh</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3 leading-tight">
+            A social-impact institution built for last-mile credibility and measurable outcomes.
+          </h2>
+          
+          <p class="mt-5 text-sm text-slate-600 leading-relaxed">
+            Kalpavriksh is a community development organisation committed to the social and economic empowerment of rural, tribal and marginalised populations across Eastern and North-East India. As the not-for-profit and social-impact wing of Basal Initiative Pvt. Ltd., we pair deep social-sector experience with the technical and implementation discipline of a modern development enterprise.
+          </p>
+          
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            For two decades, we have partnered with governments, CSR funders, multilateral agencies and communities themselves to convert policy and funding into measurable change at the last mile — securing food, water, income and a stronger voice for households at the very end of the development chain.
+          </p>
+
+          <div class="mt-6 p-4 rounded-2xl bg-forest-50 border border-forest-100">
+            <div class="font-bold text-sm text-forest-900">Founded 2004-2005</div>
+            <p class="text-xs text-slate-600 mt-1">
+              Kalpavriksh began with watershed and natural-resource work in Odisha's tribal heartland. Over twenty years, that early focus has grown into a multi-thematic implementation organisation delivering government and donor-funded programmes in livelihoods, water and sanitation, health, skilling and grassroots governance.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <!-- Vision & Mission Box -->
+          <div class="space-y-6">
+            
+            <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-brandTeal-500 text-white flex items-center justify-center">
+                  <i data-lucide="eye" class="w-4 h-4"></i>
+                </div>
+                <h4 class="text-lg font-bold text-forest-900">Our Vision</h4>
+              </div>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                A self-reliant rural and tribal India where every household has secure food, clean water, dignified income and an empowered voice in shaping its own future.
+              </p>
+            </div>
+
+            <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-brandRust-500 text-white flex items-center justify-center">
+                  <i data-lucide="target" class="w-4 h-4"></i>
+                </div>
+                <h4 class="text-lg font-bold text-forest-900">Our Mission</h4>
+              </div>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                To design and implement sustainable, community-owned development programmes that strengthen livelihoods, protect natural resources and build local institutions — with a deliberate focus on the most vulnerable.
+              </p>
+            </div>
+
+            <!-- Core Values -->
+            <div>
+              <h4 class="text-sm font-bold text-forest-900 mb-3 uppercase tracking-wider">Five Guiding Values</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs">
+                  <span class="font-bold text-forest-900 block">Community First</span>
+                  <span class="text-slate-500 text-[11px]">Communities are partners and decision-makers, not passive beneficiaries.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs">
+                  <span class="font-bold text-forest-900 block">Equity & Inclusion</span>
+                  <span class="text-slate-500 text-[11px]">Prioritising ST, SC, women and economically weakest households.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs">
+                  <span class="font-bold text-forest-900 block">Sustainability</span>
+                  <span class="text-slate-500 text-[11px]">Building local institutions and skills that outlast the project.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200 text-xs">
+                  <span class="font-bold text-forest-900 block">Integrity & Evidence</span>
+                  <span class="text-slate-500 text-[11px]">Transparent stewardship and measuring verified outcomes, not just activity.</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Our Work: Six Pillars -->
+  <section id="work" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Our Work</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Six Pillars Guide Everything We Do</h2>
+        <p class="text-earth-moss text-sm mt-3">Interconnected domains built for community resilience and long-term self-reliance.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Pillar 1 -->
+        <div class="shadcn-card bg-white p-7 rounded-2xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-earth-sage/45 text-earth-dark border border-earth-gold/30 flex items-center justify-center mb-4">
+            <i data-lucide="wheat" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">Food Security</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Strengthening household and community food systems through improved agriculture, kitchen gardens, grain banks and nutrition awareness.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="shadcn-card bg-white p-7 rounded-2xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-earth-sage/45 text-earth-dark border border-earth-gold/30 flex items-center justify-center mb-4">
+            <i data-lucide="tree-pine" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">Natural Resource Management</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Protecting and regenerating land, forests and soil through watershed development, afforestation and community-managed commons.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="shadcn-card bg-white p-7 rounded-2xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4">
+            <i data-lucide="waves" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">Water</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Ensuring reliable drinking water and irrigation through water harvesting, source sustainability, sanitation and community water governance.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="shadcn-card bg-white p-7 rounded-2xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-brandRust-50 text-brandRust-600 flex items-center justify-center mb-4">
+            <i data-lucide="coins" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">Income & Livelihood Initiatives</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Building dignified, diversified incomes through farm and non-farm livelihoods, skilling, enterprise promotion, and market and credit linkages.
+          </p>
+        </div>
+
+        <!-- Pillar 5 -->
+        <div class="shadcn-card bg-white p-7 rounded-2xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mb-4">
+            <i data-lucide="landmark" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">Grassroots Governance</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Empowering communities to claim rights and entitlements by strengthening local institutions, panchayat engagement and access to schemes.
+          </p>
+        </div>
+
+        <!-- Pillar 6 -->
+        <div class="shadcn-card bg-white p-7 rounded-2xl border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-earth-sage/45 text-earth-dark border border-earth-gold/30 flex items-center justify-center mb-4">
+            <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-forest-900">Health & Community Wellbeing</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Improving preventive health awareness, community screening, nutrition practices and access to essential health support.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Programs & Domains Of Work -->
+  <section id="programs" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-forest-800 bg-forest-50 px-3 py-1 rounded-full border border-forest-200">Execution Capability</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Programs And Domains Of Work</h2>
+        <p class="text-earth-moss text-sm mt-3">
+          Kalpavriksh designs and delivers multi-thematic development programmes for rural, tribal and marginalised communities.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-forest-300 transition">
+          <div class="text-xs font-bold text-brandTeal-600 uppercase">Program 01</div>
+          <h4 class="text-lg font-bold text-forest-900 mt-1">Watershed Development</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Soil and water conservation, land treatment, water harvesting and livelihood integration for climate-resilient village ecosystems.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-forest-300 transition">
+          <div class="text-xs font-bold text-brandRust-600 uppercase">Program 02</div>
+          <h4 class="text-lg font-bold text-forest-900 mt-1">Tribal Empowerment & Livelihoods</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Flagship work with tribal communities to improve income, strengthen institutions and support self-reliance.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-forest-300 transition">
+          <div class="text-xs font-bold text-brandOchre-600 uppercase">Program 03</div>
+          <h4 class="text-lg font-bold text-forest-900 mt-1">Cluster Level Resource Centres</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Decentralised support hubs for community institutions, village organisations and local development programmes.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-forest-300 transition">
+          <div class="text-xs font-bold text-brandBlue-600 uppercase">Program 04</div>
+          <h4 class="text-lg font-bold text-forest-900 mt-1">Health Programs</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Community health, screening, awareness and preventive health initiatives for stronger rural wellbeing systems and families.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-forest-300 transition">
+          <div class="text-xs font-bold text-brandLime-600 uppercase">Program 05</div>
+          <h4 class="text-lg font-bold text-forest-900 mt-1">Skill Development & Capacity Building</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Training under national skilling programmes and local livelihood-readiness initiatives for employment and enterprise pathways.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-forest-300 transition">
+          <div class="text-xs font-bold text-brandTeal-600 uppercase">Program 06</div>
+          <h4 class="text-lg font-bold text-forest-900 mt-1">Water, Sanitation & Hygiene</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Drinking water, sanitation, hygiene behaviour change, community water governance and solid waste management systems for cleaner settlements.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footprint: Where We Work (12 States) -->
+  <section id="footprint" class="py-20 bg-forest-900 text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-earth-sage bg-forest-800 px-3 py-1 rounded-full border border-forest-700">Footprint</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">Where We Work</h2>
+          <p class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Kalpavriksh concentrates its work where exclusion and need are deepest — across Eastern India and the Seven Sister states of North-East India. Built for difficult geographies and last-mile trust.
+          </p>
+          <p class="mt-3 text-xs text-slate-400 leading-relaxed">
+            This regional focus gives Kalpavriksh cultural fluency, established community relationships and the field presence required for credible, large-scale implementation across rural, tribal and marginalised communities.
+          </p>
+
+          <div class="mt-8 grid grid-cols-3 gap-4 border-t border-forest-800 pt-6">
+            <div>
+              <div class="text-3xl font-extrabold text-white">12</div>
+              <div class="text-xs text-slate-300 mt-0.5">States covered</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold text-brandTeal-400">7</div>
+              <div class="text-xs text-slate-300 mt-0.5">North-East states</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold text-brandOchre-400">1M+</div>
+              <div class="text-xs text-slate-300 mt-0.5">People reached</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="bg-forest-950/80 p-8 rounded-3xl border border-forest-800">
+            <h4 class="text-sm font-bold text-earth-sage uppercase tracking-wider mb-6 flex items-center gap-2">
+              <i data-lucide="map" class="w-4 h-4"></i>
+              Active State Operations
+            </h4>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-400"></span>
+                <span class="text-xs font-semibold text-white">Odisha (HQ)</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-400"></span>
+                <span class="text-xs font-semibold text-white">Chhattisgarh</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-400"></span>
+                <span class="text-xs font-semibold text-white">Jharkhand</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-400"></span>
+                <span class="text-xs font-semibold text-white">Bihar</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-400"></span>
+                <span class="text-xs font-semibold text-white">West Bengal</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandLime-400"></span>
+                <span class="text-xs font-semibold text-white">Assam</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandLime-400"></span>
+                <span class="text-xs font-semibold text-white">Arunachal Pradesh</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandLime-400"></span>
+                <span class="text-xs font-semibold text-white">Meghalaya</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandLime-400"></span>
+                <span class="text-xs font-semibold text-white">Manipur</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandLime-400"></span>
+                <span class="text-xs font-semibold text-white">Mizoram</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandLime-400"></span>
+                <span class="text-xs font-semibold text-white">Nagaland</span>
+              </div>
+              <div class="p-3 rounded-xl bg-forest-900 border border-forest-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brandLime-400"></span>
+                <span class="text-xs font-semibold text-white">Tripura</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Communities We Serve -->
+  <section class="py-16 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandRust-600 bg-brandRust-50 px-3 py-1 rounded-full border border-brandRust-200">Communities First</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Communities We Serve</h2>
+        <p class="text-earth-moss text-sm mt-2">
+          Our programmes are designed for India's most vulnerable and underserved groups.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="sprout" class="w-5 h-5 mx-auto text-forest-900 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Small & Marginal Farmers</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="scissors" class="w-5 h-5 mx-auto text-brandRust-500 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Artisans & Weavers</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="fish" class="w-5 h-5 mx-auto text-brandBlue-500 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Livestock & Fisherfolk</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="tree-deciduous" class="w-5 h-5 mx-auto text-emerald-600 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Forest Produce Gatherers</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="hard-hat" class="w-5 h-5 mx-auto text-amber-600 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Wage & Migrant Labour</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="building-2" class="w-5 h-5 mx-auto text-slate-600 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Urban Marginalised</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="store" class="w-5 h-5 mx-auto text-brandOchre-500 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Micro & Small Entrepreneurs</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="cloud-lightning" class="w-5 h-5 mx-auto text-red-500 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Disaster-Prone Communities</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="compass" class="w-5 h-5 mx-auto text-purple-600 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Internally Displaced</div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center hover:bg-forest-50 transition">
+          <i data-lucide="shield-alert" class="w-5 h-5 mx-auto text-brandTeal-600 mb-2"></i>
+          <div class="text-xs font-bold text-forest-900">Other Vulnerable Groups</div>
+        </div>
+
+      </div>
+
+      <div class="mt-8 p-6 rounded-2xl bg-earth-sage/45 border border-earth-gold/40/80 text-center">
+        <p class="text-xs text-earth-moss max-w-3xl mx-auto leading-relaxed">
+          <strong>~70% ST / SC Participation:</strong> Around 70% of the individuals we work with belong to Scheduled Tribe and Scheduled Caste communities from the economically weakest sections of rural and tribal India. Our work is deliberately concentrated where development most often fails to reach — ensuring those left behind are reached first.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SDG Alignment (10 Goals) -->
+  <section id="impact" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Global Alignment</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Sustainable Development Goals</h2>
+        <p class="text-earth-moss text-sm mt-3">
+          Kalpavriksh's work directly advances ten United Nations Sustainable Development Goals.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+        
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-red-600 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 1</div>
+          <div class="font-bold text-xs text-slate-900">No Poverty</div>
+          <div class="text-[11px] text-slate-500 mt-1">Livelihoods & income growth</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-amber-600 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 2</div>
+          <div class="font-bold text-xs text-slate-900">Zero Hunger</div>
+          <div class="text-[11px] text-slate-500 mt-1">Food security through agriculture</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 3</div>
+          <div class="font-bold text-xs text-slate-900">Good Health</div>
+          <div class="text-[11px] text-slate-500 mt-1">Community screening & clinic access</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-orange-600 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 5</div>
+          <div class="font-bold text-xs text-slate-900">Gender Equality</div>
+          <div class="text-[11px] text-slate-500 mt-1">Women-led inclusive institutions</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-cyan-600 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 6</div>
+          <div class="font-bold text-xs text-slate-900">Clean Water & San.</div>
+          <div class="text-[11px] text-slate-500 mt-1">Water sanitation & governance</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-yellow-500 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 7</div>
+          <div class="font-bold text-xs text-slate-900">Clean Energy</div>
+          <div class="text-[11px] text-slate-500 mt-1">Biogas & clean energy access</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-rose-700 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 8</div>
+          <div class="font-bold text-xs text-slate-900">Decent Work</div>
+          <div class="text-[11px] text-slate-500 mt-1">Skilling & micro-enterprise</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-amber-500 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 11</div>
+          <div class="font-bold text-xs text-slate-900">Sustainable Comms</div>
+          <div class="text-[11px] text-slate-500 mt-1">Resilient self-reliant villages</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-green-700 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 13</div>
+          <div class="font-bold text-xs text-slate-900">Climate Action</div>
+          <div class="text-[11px] text-slate-500 mt-1">Watersheds & climate resilience</div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-emerald-800 text-white font-bold flex items-center justify-center text-xs mb-2">SDG 15</div>
+          <div class="font-bold text-xs text-slate-900">Life on Land</div>
+          <div class="text-[11px] text-slate-500 mt-1">Afforestation & land regeneration</div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Approach: 5-Stage Community-Led Model -->
+  <section class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-forest-800 bg-forest-50 px-3 py-1 rounded-full border border-forest-200">Execution Framework</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Our Community-Led Approach</h2>
+        <p class="text-earth-moss text-sm mt-3">We follow a community-led, institution-building model designed for lasting impact.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+        
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-forest-900 text-white font-bold text-xs flex items-center justify-center mb-3">1</div>
+          <h4 class="font-bold text-sm text-forest-900">Listen & Map</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Participatory needs assessment and resource mapping with the community.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandTeal-600 text-white font-bold text-xs flex items-center justify-center mb-3">2</div>
+          <h4 class="font-bold text-sm text-forest-900">Organise</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Strengthen or form SHGs, FPOs, village organisations and user committees.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandOchre-500 text-white font-bold text-xs flex items-center justify-center mb-3">3</div>
+          <h4 class="font-bold text-sm text-forest-900">Build Capacity</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Training, skilling and handholding for households and local institutions.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandRust-500 text-white font-bold text-xs flex items-center justify-center mb-3">4</div>
+          <h4 class="font-bold text-sm text-forest-900">Implement & Link</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Deliver programmes and connect communities to schemes, markets and finance.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-brandLime-600 text-white font-bold text-xs flex items-center justify-center mb-3">5</div>
+          <h4 class="font-bold text-sm text-forest-900">Sustain & Exit</h4>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Transfer ownership to local institutions so that impact continues after project completion.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Livelihood Methodology -->
+  <section id="methodology" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Methodology</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Livelihood Methodology</h2>
+        <p class="text-earth-moss text-sm mt-3">
+          Small and marginalised producers can earn more when they own and operate enterprises of their own.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm">
+        <div class="border-b border-slate-100 pb-6 mb-8">
+          <span class="text-xs font-bold text-brandRust-600 uppercase">Enterprise Pathway</span>
+          <h3 class="text-2xl font-bold text-forest-900 mt-1">From Dependence to Producer-Owned Growth</h3>
+          <p class="text-xs text-slate-600 mt-2">
+            Our methodology builds collective ownership, enterprise discipline, market access and lasting confidence through connected community pathways. Outcome: Communities move into self-managed, surplus-generating enterprises with capability and control over their future.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+            <div class="w-8 h-8 rounded-lg bg-forest-900 text-white flex items-center justify-center font-bold text-xs mb-3">01</div>
+            <h4 class="text-sm font-bold text-forest-900">The Collective Enterprise Model</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              When small producers pool resources, they unlock scale — stronger bargaining, low-interest finance, technology and shared infrastructure.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+            <div class="w-8 h-8 rounded-lg bg-brandTeal-600 text-white flex items-center justify-center font-bold text-xs mb-3">02</div>
+            <h4 class="text-sm font-bold text-forest-900">Reviving Cooperatives</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              Infusing traditional artisan and farming cooperatives with modern governance, digital bookkeeping, and quality standards.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+            <div class="w-8 h-8 rounded-lg bg-brandRust-500 text-white flex items-center justify-center font-bold text-xs mb-3">03</div>
+            <h4 class="text-sm font-bold text-forest-900">Grant to Self-Reliant Enterprise</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              Using initial CSR grant capital strictly to build revenue-generating assets and cash reserves that sustain ongoing operations.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+            <div class="w-8 h-8 rounded-lg bg-brandOchre-500 text-white flex items-center justify-center font-bold text-xs mb-3">04</div>
+            <h4 class="text-sm font-bold text-forest-900">Producer-Market Symbiosis</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+              Direct linkage to institutional buyers, modern retail and B2B aggregators without margin-eroding middlemen.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Leadership Team & Governing Board -->
+  <section id="team" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-forest-800 bg-forest-50 px-3 py-1 rounded-full border border-forest-200">Governance & Accountability</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Leadership Team</h2>
+        <p class="text-earth-moss text-sm mt-3">
+          Kalpavriksh is guided by experienced leadership and a volunteer governing board that provide strategic direction, institutional oversight and field accountability.
+        </p>
+      </div>
+
+      <!-- Executive Leadership Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        
+        <!-- Leader 1: Founder -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-brandTeal-600">01</span>
+            <h3 class="text-lg font-bold text-forest-900 mt-1">Jeevan Sangram Dash</h3>
+            <div class="text-xs font-semibold text-brandTeal-700">Founder Director & Chief Functionary</div>
+            <p class="text-xs text-slate-600 mt-3 leading-relaxed">
+              Social entrepreneur and development professional with cross-sector experience spanning agribusiness, rural development, healthcare access, livelihood promotion and sustainability-driven enterprise. Leads strategy, partnerships, programme design and institutional growth.
+            </p>
+          </div>
+        </div>
+
+        <!-- Leader 2: Finance -->
+        <div class="shadcn-card bg-white p-6 rounded-2xl border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-brandTeal-600">02</span>
+            <h3 class="text-lg font-bold text-forest-900 mt-1">Saurav Sethi</h3>
+            <div class="text-xs font-semibold text-brandTeal-700">Director, Finance & Compliance</div>
+            <p class="text-xs text-slate-600 mt-3 leading-relaxed">
+              Leads financial governance, institutional compliance, audit management, grant administration, budgeting and donor reporting. Safeguards transparency, accountability, internal controls and long-term financial stewardship.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Governing Board of Trustees Box -->
+      <div class="mt-12 bg-slate-50 rounded-3xl p-8 border border-slate-200">
+        <div class="max-w-2xl mb-6">
+          <span class="text-xs font-bold text-forest-800 uppercase tracking-wider">Governing Board / Board of Trustees</span>
+          <h3 class="text-xl font-bold text-forest-900 mt-1">Volunteer Institutional Oversight</h3>
+          <p class="text-xs text-slate-600 mt-1">A volunteer governing board provides strategic direction, institutional oversight and policy guidance.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-white border border-slate-200">
+            <div class="font-bold text-sm text-forest-900">Jeevan Sangram Dash</div>
+            <div class="text-xs text-brandTeal-700 font-medium">Chairperson</div>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-slate-200">
+            <div class="font-bold text-sm text-forest-900">Banhi Balaya Satapathy</div>
+            <div class="text-xs text-brandTeal-700 font-medium">Treasurer; Governance & Strategic Advisory</div>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-slate-200">
+            <div class="font-bold text-sm text-forest-900">Arundhati Satapathy</div>
+            <div class="text-xs text-brandTeal-700 font-medium">Member; Institutional Development & Outreach</div>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-slate-200">
+            <div class="font-bold text-sm text-forest-900">Abira Ganguli</div>
+            <div class="text-xs text-brandTeal-700 font-medium">Member; HR & Admin</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Ecosystem, Partnerships & Why Partner -->
+  <section id="partners" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Collaboration</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-900 mt-3">Our Ecosystem And Partnerships</h2>
+        <p class="text-earth-moss text-sm mt-3">
+          As the social-impact wing of Basal Initiative Pvt. Ltd., Kalpavriksh draws on appropriate technology, agri and clean-energy expertise, and a results-driven delivery culture.
+        </p>
+      </div>
+
+      <!-- Ecosystem Chips -->
+      <div class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto mb-16">
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">State & Central Governments</span>
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">Corporate CSR Funders</span>
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">Multilateral Agencies</span>
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">Community Institutions & SHGs</span>
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">NABARD / SIDBI</span>
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">Banks and Cooperatives</span>
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">Basal Initiative Technical Ecosystem</span>
+        <span class="px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-800 shadow-sm">Academic and Research Partners</span>
+      </div>
+
+      <!-- Why Partner With Kalpavriksh (5 Pillars) -->
+      <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm">
+        <h3 class="text-2xl font-bold text-forest-900 text-center mb-8">Why Partner With Kalpavriksh</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+          
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-xs font-bold text-brandTeal-600 uppercase">01</div>
+            <h4 class="font-bold text-sm text-forest-900 mt-1">20 Years Field Presence</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Credible, on-ground implementation across Eastern and North-East India since 2004.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-xs font-bold text-brandRust-500 uppercase">02</div>
+            <h4 class="font-bold text-sm text-forest-900 mt-1">Most Vulnerable First</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Deliberate focus on ST/SC communities, women and economically weakest households.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-xs font-bold text-brandOchre-500 uppercase">03</div>
+            <h4 class="font-bold text-sm text-forest-900 mt-1">Outcome-Led Design</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Transparent reporting, independent verification and SDG-aligned impact metrics.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-xs font-bold text-brandBlue-500 uppercase">04</div>
+            <h4 class="font-bold text-sm text-forest-900 mt-1">Last-Mile Trust</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">A trusted bridge between funding and the communities most often left behind.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-xs font-bold text-brandLime-600 uppercase">05</div>
+            <h4 class="font-bold text-sm text-forest-900 mt-1">Backed by Basal</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Access to technical depth in AgriTech, Renewable Energy and Energy Efficiency.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Partner With Us Desk -->
+  <section id="contact" class="py-20 bg-[#EAE7BE]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Contact Desk Info -->
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-600 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Contact Desk</span>
+          <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Partner With Us</h2>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+            For CSR funders, government agencies, development institutions and community partners seeking credible last-mile implementation.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            
+            <a href="mailto:business@kalpavrikshfoundation.org" class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 hover:bg-forest-50 border border-slate-200 transition group">
+              <div class="w-10 h-10 rounded-xl bg-white text-forest-900 flex items-center justify-center shadow-sm shrink-0 border border-slate-200 group-hover:bg-forest-900 group-hover:text-white transition">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 font-semibold uppercase">Email Desk</div>
+                <div class="text-sm font-bold text-forest-900 mt-0.5">business@kalpavrikshfoundation.org</div>
+              </div>
+            </a>
+
+            <a href="https://wa.me/917873112221" target="_blank" class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 hover:bg-forest-50 border border-slate-200 transition group">
+              <div class="w-10 h-10 rounded-xl bg-white text-green-600 flex items-center justify-center shadow-sm shrink-0 border border-slate-200 group-hover:bg-green-600 group-hover:text-white transition">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 font-semibold uppercase">WhatsApp & Direct Call</div>
+                <div class="text-sm font-bold text-forest-900 mt-0.5">+91 7873 11 2221</div>
+              </div>
+            </a>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <div class="w-10 h-10 rounded-xl bg-white text-forest-900 flex items-center justify-center shadow-sm shrink-0 border border-slate-200">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 font-semibold uppercase">Registered Office</div>
+                <div class="text-xs text-slate-700 font-medium mt-0.5 leading-relaxed">Phulbani, Kandhamal, Odisha - 762001</div>
+                <div class="text-[11px] text-slate-400 mt-1">Registrations: Society Reg 21840/18, PAN AAATK3742L, 12AA & 80G Certified</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Interactive Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200 shadow-sm">
+            <h3 class="text-xl font-bold text-forest-900">Send Partnership Enquiry</h3>
+            <p class="text-xs text-slate-500 mt-1">Share your organisation details, target region and project brief. Direct routing to our partnership desk.</p>
+
+            <form class="partnership-form mt-6 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
+                  <input type="text" name="name" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Organisation / Company *</label>
+                  <input type="text" name="organization" required placeholder="Company or Foundation Name" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Email Address *</label>
+                  <input type="email" name="email" required placeholder="name@organization.com" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Phone / WhatsApp</label>
+                  <input type="tel" name="phone" placeholder="+91 98765 43210" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Area of Partnership / Vertical</label>
+                <select name="vertical" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+                  <option value="CSR Partnership (General)">CSR Partnership (General)</option>
+                  <option value="YarnAbhusan (Artisan & Weaver Livelihoods)">YarnAbhusan (Artisan & Weaver Livelihoods)</option>
+                  <option value="FarMade (Agri-produce & FPO/SHG Value Addition)">FarMade (Agri-produce & FPO/SHG Value Addition)</option>
+                  <option value="Waste (4Rs Circular Village Systems)">Waste (4Rs Circular Village Systems)</option>
+                  <option value="WASH (Water, Sanitation & Hygiene)">WASH (Water, Sanitation & Hygiene)</option>
+                  <option value="Sustainable Livelihood Centres">Sustainable Livelihood Centres</option>
+                  <option value="SwasthVriksh Clinic & Diagnostic Centre">SwasthVriksh Clinic & Diagnostic Centre</option>
+                  <option value="Watershed & Tribal Empowerment">Watershed & Tribal Empowerment</option>
+                  <option value="Government Mission Convergence">Government Mission Convergence</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Project Brief / Message</label>
+                <textarea name="message" rows="4" placeholder="Briefly describe your target geography, timeline, budget scale or partnership objective..." class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none"></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+                <button type="submit" data-type="email" class="w-full sm:w-auto px-6 py-3 rounded-xl font-bold text-sm text-white bg-forest-900 hover:bg-forest-800 transition shadow-sm flex items-center justify-center gap-2">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>Send via Email Desk</span>
+                </button>
+                <button type="submit" data-type="whatsapp" class="w-full sm:w-auto px-6 py-3 rounded-xl font-bold text-sm text-green-700 bg-green-50 hover:bg-green-100 border border-green-200 transition flex items-center justify-center gap-2">
+                  <i data-lucide="message-circle" class="w-4 h-4 text-green-600"></i>
+                  <span>Send on WhatsApp</span>
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="bg-earth-dark text-earth-sage/90 pt-16 pb-12 border-t border-earth-moss">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-earth-moss">
+        
+        <!-- Col 1: Brand & Identity -->
+        <div class="lg:col-span-2">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-14 w-auto brightness-110 mb-4 bg-white p-1 rounded-lg">
+          <p class="text-sm font-serif italic text-earth-sage">
+            "Rooted in communities. Growing resilience."
+          </p>
+          <p class="text-xs text-slate-400 mt-3 leading-relaxed max-w-sm">
+            Kalpavriksh is the Social Development & CSR Implementation Wing of Basal Initiative Pvt. Ltd., serving rural, tribal and marginalised communities across Eastern India and the North-East.
+          </p>
+          <div class="mt-4 text-xs text-slate-400 space-y-1">
+            <div><strong class="text-slate-200">Email:</strong> business@kalpavrikshfoundation.org</div>
+            <div><strong class="text-slate-200">Phone:</strong> +91 7873 11 2221</div>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="#about" class="hover:text-white transition">About Kalpavriksh</a></li>
+            <li><a href="#work" class="hover:text-white transition">Six Pillars of Work</a></li>
+            <li><a href="#programs" class="hover:text-white transition">Programs & Domains</a></li>
+            <li><a href="#impact" class="hover:text-white transition">Impact & SDGs</a></li>
+            <li><a href="#methodology" class="hover:text-white transition">Livelihood Methodology</a></li>
+            <li><a href="#team" class="hover:text-white transition">Leadership & Board</a></li>
+            <li><a href="#legal" class="hover:text-white transition">Statutory Credentials</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Brands & Verticals -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Brands & Verticals</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="yarnabhusan.html" class="text-brandRust-400 hover:text-white transition flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brandRust-400"></span>YarnAbhusan</a></li>
+            <li><a href="farmade.html" class="text-brandOchre-400 hover:text-white transition flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brandOchre-400"></span>FarMade</a></li>
+            <li class="pt-2"><a href="waste.html" class="text-brandLime-400 hover:text-white transition flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brandLime-400"></span>Waste (4Rs Loop)</a></li>
+            <li><a href="wash.html" class="text-brandTeal-400 hover:text-white transition flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brandTeal-400"></span>WASH</a></li>
+            <li><a href="sustainable-livelihood-centres.html" class="text-brandOchre-400 hover:text-white transition flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brandOchre-400"></span>Livelihood Centres</a></li>
+            <li><a href="swasthvriksh.html" class="text-brandBlue-400 hover:text-white transition flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brandBlue-400"></span>SwasthVriksh Clinic</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Regions & Statutory -->
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Focus Regions</h4>
+          <p class="text-xs text-slate-400 leading-relaxed mb-3">
+            Odisha, Chhattisgarh, Jharkhand, Bihar, West Bengal, Assam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland & Tripura.
+          </p>
+          <div class="text-[11px] text-slate-500 border-t border-forest-900 pt-3">
+            <div>Reg No: 21840/18</div>
+            <div>PAN: AAATK3742L</div>
+            <div>12AA & 80G Certified</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-4">
+        <div>
+          © 2026 Kalpavriksh. All rights reserved. Social Development & CSR Wing of Basal Initiative Pvt. Ltd.
+        </div>
+        <div class="flex items-center space-x-6 text-xs text-slate-400">
+          <a href="https://wa.me/917873112221" target="_blank" class="hover:text-white transition">WhatsApp Support</a>
+          <a href="mailto:business@kalpavrikshfoundation.org" class="hover:text-white transition">business@kalpavrikshfoundation.org</a>
+          <a href="https://basalinitiatives.in" target="_blank" class="hover:text-white transition">Basal Home</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Reusable Partner Modal Dialog -->
+  <div id="partner-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-100 relative">
+      <button class="close-partner-modal absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700 rounded-lg hover:bg-slate-100">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="flex items-center gap-2 mb-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-brandTeal-500"></span>
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-700">CSR & Institutional Desk</span>
+      </div>
+      <h3 class="text-xl font-bold text-forest-900">Partner with Kalpavriksh</h3>
+      <p class="text-xs text-slate-500 mt-1">Bring credible last-mile implementation to communities that need it most.</p>
+
+      <form class="partnership-form mt-5 space-y-3.5">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
+          <input type="text" name="name" required placeholder="Full Name" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Organisation *</label>
+          <input type="text" name="organization" required placeholder="Organisation / Foundation" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Email *</label>
+            <input type="email" name="email" required placeholder="email@domain.com" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Phone</label>
+            <input type="tel" name="phone" placeholder="+91 98765 43210" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Initiative of Interest</label>
+          <select name="vertical" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+            <option value="General CSR Partnership">General CSR Partnership</option>
+            <option value="YarnAbhusan (Weavers & Artisans)">YarnAbhusan (Weavers & Artisans)</option>
+            <option value="FarMade (Agri Produce & FPOs)">FarMade (Agri Produce & FPOs)</option>
+            <option value="Waste (4Rs Loop)">Waste (4Rs Loop)</option>
+            <option value="WASH (Water, Sanitation, Hygiene)">WASH (Water, Sanitation, Hygiene)</option>
+            <option value="Sustainable Livelihood Centres">Sustainable Livelihood Centres</option>
+            <option value="SwasthVriksh Clinic & Diagnostic Centre">SwasthVriksh Clinic & Diagnostic Centre</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Brief Description</label>
+          <textarea name="message" rows="3" placeholder="Target state/district, CSR mandate, or scope..." class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none"></textarea>
+        </div>
+
+        <div class="pt-2 flex gap-3">
+          <button type="submit" data-type="email" class="flex-1 py-2.5 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition">
+            Send via Email
+          </button>
+          <button type="submit" data-type="whatsapp" class="flex-1 py-2.5 rounded-xl font-bold text-xs text-green-700 bg-green-50 hover:bg-green-100 border border-green-200 transition">
+            Send on WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
