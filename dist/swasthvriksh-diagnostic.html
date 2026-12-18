@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SwasthVriksh Clinic & Diagnostic Centre (A3 RMT) | Care at Your Doorstep | Kalpavriksh</title>
+  <meta name="description" content="Health checks, diagnostic tests and doctor consultations close to where you live. SwasthVriksh is an initiative of Kalpavriksh Sustainable Development Foundation, powered by A3 RMT's remote health technology.">
+  
+  <link rel="icon" type="image/jpeg" href="assets/images/swasthvriksh-logo.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            earth: {
+              dark: '#28301C',
+              moss: '#323D25',
+              gold: '#9A7E3B',
+              sage: '#D2CF9A',
+            },
+            forest: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#9A7E3B',
+              600: '#323D25',
+              700: '#323D25',
+              800: '#323D25',
+              900: '#28301C',
+              950: '#28301C',
+            },
+            brandTeal: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandRust: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandOchre: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#9A7E3B',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandBlue: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            },
+            brandLime: {
+              50: '#f5f4e6',
+              100: '#ebe9cc',
+              200: '#D2CF9A',
+              300: '#D2CF9A',
+              400: '#9A7E3B',
+              500: '#323D25',
+              600: '#28301C',
+              700: '#28301C',
+              800: '#28301C',
+              900: '#28301C',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-earth-sage text-earth-dark antialiased font-sans selection:bg-earth-sage/40 selection:text-earth-dark">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-earth-dark text-earth-sage py-2 sm:py-2.5 px-3 sm:px-6 border-b border-earth-moss">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 sm:gap-4 text-center sm:text-left">
+      <div class="flex items-center justify-center sm:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-earth-gold animate-pulse shrink-0"></span>
+        <span class="font-medium text-[11px] sm:text-xs text-earth-sage tracking-wide">
+          <span class="hidden sm:inline">SwasthVriksh Clinic &amp; Diagnostic Centre · Powered by A3 RMT</span>
+          <span class="sm:hidden font-semibold">SwasthVriksh Diagnostic · A3 RMT</span>
+        </span>
+      </div>
+      <div class="flex items-center justify-center gap-2.5 sm:gap-4 text-[11px] sm:text-xs text-earth-sage/90">
+        <a href="mailto:business@kalpavrikshfoundation.org" class="hover:text-white transition-colors flex items-center gap-1.5 text-earth-sage">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span class="hidden xs:inline">business@kalpavrikshfoundation.org</span>
+          <span class="xs:hidden">Email Desk</span>
+        </a>
+        <span class="text-earth-moss select-none">|</span>
+        <a href="https://wa.me/917873112221?text=Hello%20SwasthVriksh%20Diagnostic" target="_blank" class="hover:text-white transition-colors flex items-center gap-1 text-earth-sage font-semibold">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-earth-gold shrink-0"></i>
+          <span>+91 7873 11 2221</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="sticky top-0 z-50 navbar-glass shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="index.html" class="flex items-center gap-3 shrink-0">
+          <img src="assets/images/kalpavriksh-logo.jpg" alt="Kalpavriksh Logo" class="h-14 w-auto object-contain mix-blend-multiply">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center space-x-1">
+          <a href="index.html" class="px-2.5 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition whitespace-nowrap">Home</a>
+          
+          <!-- Brands Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1 px-2.5 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition focus:outline-none whitespace-nowrap">
+              <span>Brands</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-earth-moss"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-80 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="yarnabhusan.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item">
+                <div class="w-10 h-10 rounded-lg bg-brandRust-50 text-brandRust-500 flex items-center justify-center shrink-0 border border-brandRust-100">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandRust-600">YarnAbhusan</div>
+                  <div class="text-xs text-slate-500">Handlooms &amp; handicrafts artisan enterprise.</div>
+                </div>
+              </a>
+              <a href="farmade.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-500 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="apple" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandOchre-600">FarMade</div>
+                  <div class="text-xs text-slate-500">Agri-commodities &amp; village-level value addition.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Core Initiatives Dropdown -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1 px-2.5 py-2 rounded-lg text-sm font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 transition focus:outline-none whitespace-nowrap">
+              <span>Core Initiatives</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-earth-moss"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-96 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="waste.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item">
+                <div class="w-10 h-10 rounded-lg bg-brandLime-50 text-brandLime-600 flex items-center justify-center shrink-0 border border-brandLime-100">
+                  <i data-lucide="recycle" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandLime-600">Waste (4Rs Loop)</div>
+                  <div class="text-xs text-slate-500">Reduce, Reuse, Recycle &amp; Recover.</div>
+                </div>
+              </a>
+              <a href="wash.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandTeal-50 text-brandTeal-500 flex items-center justify-center shrink-0 border border-brandTeal-100">
+                  <i data-lucide="droplets" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandTeal-600">WASH</div>
+                  <div class="text-xs text-slate-500">Water, sanitation &amp; enduring hygiene.</div>
+                </div>
+              </a>
+              <a href="sustainable-livelihood-centres.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandOchre-50 text-brandOchre-600 flex items-center justify-center shrink-0 border border-brandOchre-100">
+                  <i data-lucide="briefcase" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandOchre-700">Sustainable Livelihood Centres</div>
+                  <div class="text-xs text-slate-500">Local skills. Local enterprise. Lasting income.</div>
+                </div>
+              </a>
+              <a href="swasthvriksh.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandBlue-50 text-brandBlue-500 flex items-center justify-center shrink-0 border border-brandBlue-100">
+                  <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandBlue-600">SwasthVriksh Clinic</div>
+                  <div class="text-xs text-slate-500">Clinic, diagnostics &amp; Swasth Prahari care.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- SwasthVriksh Dropdown Active -->
+          <div class="relative group">
+            <button type="button" aria-expanded="false" class="flex items-center gap-1 px-2.5 py-2 rounded-lg text-sm font-semibold text-brandBlue-700 bg-brandBlue-50 focus:outline-none whitespace-nowrap">
+              <span>SwasthVriksh</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-brandBlue-600"></i>
+            </button>
+            <div class="dropdown-menu absolute left-0 w-96 bg-white rounded-2xl shadow-xl border border-slate-100 p-2 z-50">
+              <a href="swasthvriksh-diagnostic.html" class="flex items-start gap-3 p-3 rounded-xl bg-brandBlue-50/70 border border-brandBlue-100 transition">
+                <div class="w-10 h-10 rounded-lg bg-brandBlue-500 text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="stethoscope" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-brandBlue-800">SwasthVriksh Diagnostic (A3 RMT)</div>
+                  <div class="text-xs text-slate-500">100-clinic remote health kit &amp; 15 clinical facilities.</div>
+                </div>
+              </a>
+              <a href="mobilab-diagnostic.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition group/item mt-1">
+                <div class="w-10 h-10 rounded-lg bg-brandTeal-50 text-brandTeal-600 flex items-center justify-center shrink-0 border border-brandTeal-100">
+                  <i data-lucide="flask-conical" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-slate-900 group-hover/item:text-brandTeal-700">Mobilab Diagnostic Centres</div>
+                  <div class="text-xs text-slate-500">100-lab AI point-of-care network powered by Mobilab.</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Section anchors -->
+          <a href="#about" class="px-2 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 whitespace-nowrap">About Us</a>
+          <a href="#facilities" class="px-2 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 whitespace-nowrap">Facilities</a>
+          <a href="#services" class="px-2 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 whitespace-nowrap">Services</a>
+          <a href="#doorstep" class="px-2 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 whitespace-nowrap">Doorstep</a>
+          <a href="#faqs" class="px-2 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 whitespace-nowrap">FAQs</a>
+          <a href="#contact" class="px-2 py-2 rounded-lg text-xs font-medium text-earth-moss hover:text-earth-dark hover:bg-white/45 whitespace-nowrap">Contact</a>
+        </nav>
+
+        <!-- Right CTA Button -->
+        <div class="hidden sm:flex items-center gap-3 shrink-0">
+          <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition shadow-sm whitespace-nowrap">
+            <span>Book a Home Visit</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <div class="lg:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="p-2.5 rounded-xl text-slate-700 hover:text-brandBlue-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brandBlue-500 transition">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Pop-Type Mobile Navigation Menu Modal -->
+  <div id="mobile-menu" class="mobile-pop-overlay lg:hidden">
+    <div class="mobile-pop-card flex flex-col max-h-[88vh]">
+      
+      <!-- Pop Card Header -->
+      <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50/70 shrink-0">
+        <a href="swasthvriksh-diagnostic.html" class="flex items-center gap-2.5">
+          <img src="assets/images/swasthvriksh-logo.jpg" alt="SwasthVriksh Logo" class="h-10 w-auto object-contain rounded-lg">
+        </a>
+        <button id="mobile-menu-close" type="button" aria-label="Close menu" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 active:scale-95 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Scrollable Navigation Items -->
+      <div class="flex-1 overflow-y-auto px-5 py-3 space-y-3">
+        
+        <!-- Primary Page Links -->
+        <div class="space-y-1">
+          <a href="index.html" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-forest-900 hover:bg-slate-50 transition">
+            <i data-lucide="home" class="w-4 h-4 text-slate-400"></i>
+            <span>Main Home Portal</span>
+          </a>
+          <a href="swasthvriksh.html" class="flex items-center justify-between px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-brandBlue-700 hover:bg-slate-50 transition">
+            <span class="flex items-center gap-3">
+              <i data-lucide="heart-pulse" class="w-4 h-4 text-slate-400"></i>
+              <span>SwasthVriksh Clinic</span>
+            </span>
+            <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300"></i>
+          </a>
+          <a href="swasthvriksh-diagnostic.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-bold text-brandBlue-900 bg-brandBlue-50/90 border border-brandBlue-200/80 transition">
+            <span class="flex items-center gap-3">
+              <i data-lucide="stethoscope" class="w-4 h-4 text-brandBlue-600"></i>
+              <span>SwasthVriksh Diagnostic (A3 RMT)</span>
+            </span>
+            <span class="text-[10px] uppercase tracking-wider font-extrabold text-brandBlue-700 bg-white px-2 py-0.5 rounded-full border border-brandBlue-200">Active</span>
+          </a>
+          <a href="mobilab-diagnostic.html" class="flex items-center justify-between px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-brandTeal-700 hover:bg-slate-50 transition">
+            <span class="flex items-center gap-3">
+              <i data-lucide="flask-conical" class="w-4 h-4 text-slate-400"></i>
+              <span>Mobilab Diagnostic Centres</span>
+            </span>
+            <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300"></i>
+          </a>
+          <a href="#about" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandBlue-700 hover:bg-slate-50 transition">
+            <i data-lucide="cpu" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>About Us &amp; A3 RMT Partner</span>
+          </a>
+          <a href="#facilities" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandBlue-700 hover:bg-slate-50 transition">
+            <i data-lucide="microscope" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Our Clinic Facilities (15 Systems)</span>
+          </a>
+          <a href="#services" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandBlue-700 hover:bg-slate-50 transition">
+            <i data-lucide="clipboard-list" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>Services &amp; Care at Your Doorstep</span>
+          </a>
+          <a href="#visit-process" class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-brandBlue-700 hover:bg-slate-50 transition">
+            <i data-lucide="list-checks" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span>How Your Visit Works &amp; FAQs</span>
+          </a>
+        </div>
+
+        <!-- Explore Other Initiatives & Brands -->
+        <div class="pt-2 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3.5 mb-1.5 flex items-center justify-between">
+            <span>Explore Other Initiatives &amp; Brands</span>
+          </div>
+          <div class="space-y-1">
+            <a href="sustainable-livelihood-centres.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandOchre-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandOchre-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandOchre-700">Sustainable Livelihood Centres</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandOchre-600 transition"></i>
+            </a>
+            <a href="waste.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandLime-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandLime-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandLime-700">Waste (4Rs Circular Loop)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandLime-600 transition"></i>
+            </a>
+            <a href="wash.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandTeal-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandTeal-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandTeal-700">WASH (Water &amp; Sanitation)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandTeal-600 transition"></i>
+            </a>
+            <a href="yarnabhusan.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandRust-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandRust-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandRust-700">YarnAbhusan (Weavers &amp; Artisans)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandRust-600 transition"></i>
+            </a>
+            <a href="farmade.html" class="flex items-center justify-between p-2 rounded-xl hover:bg-brandOchre-50/60 transition group">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-brandOchre-500"></span>
+                <span class="font-semibold text-xs text-slate-700 group-hover:text-brandOchre-700">FarMade (Agri &amp; Fresh Produce)</span>
+              </div>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-300 group-hover:text-brandOchre-600 transition"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pop Card Footer Actions -->
+      <div class="p-4 border-t border-slate-100 bg-slate-50/80 space-y-2.5 shrink-0">
+        <a href="#contact" class="w-full py-2.5 rounded-xl font-bold text-sm text-center text-white bg-forest-900 hover:bg-forest-800 active:scale-[0.98] transition shadow flex items-center justify-center gap-2">
+          <span>Book a Home Visit / Partner</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <a href="https://wa.me/917873112221?text=Hello%20SwasthVriksh%20Diagnostic" target="_blank" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-green-50 text-green-700 hover:bg-green-100 font-semibold border border-green-200 transition">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-green-600"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="tel:+917873112221" class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white text-slate-700 hover:bg-slate-100 font-semibold border border-slate-200 transition">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-500"></i>
+            <span>Call Desk</span>
+          </a>
+        </div>
+
+        <div class="text-center text-[11px] text-slate-400 truncate pt-0.5">
+          business@kalpavrikshfoundation.org
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="relative bg-earth-sage py-16 sm:py-24 border-b border-earth-gold/30 overflow-hidden">
+    <!-- Subtle Brand Gradient & Pattern Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-br from-earth-sage via-earth-sage to-[#C4C18B] hero-dot-grid opacity-80 pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 text-earth-dark border border-earth-gold/40 shadow-sm text-xs font-semibold mb-4">
+            <span class="w-2 h-2 rounded-full bg-earth-gold"></span>
+            <span>SwasthVriksh Clinic &amp; Diagnostic Centre</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-earth-dark tracking-tight leading-[1.15]">
+            Care at Your <span class="font-serif italic text-earth-moss underline decoration-earth-gold/70 decoration-2 underline-offset-4">Doorstep</span>
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg text-earth-moss leading-relaxed max-w-2xl">
+            Health checks, diagnostic tests and doctor consultations close to where you live. SwasthVriksh is an initiative of Kalpavriksh Sustainable Development Foundation, powered by A3 RMT's remote health technology.
+          </p>
+
+          <!-- CTAs -->
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#contact" class="px-5 py-3 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition shadow-sm">
+              Find a clinic
+            </a>
+            <a href="#contact" class="px-5 py-3 rounded-xl font-bold text-xs text-white bg-brandTeal-600 hover:bg-brandTeal-700 transition shadow-sm">
+              Book a home visit
+            </a>
+            <a href="#partner" class="open-partner-modal px-5 py-3 rounded-xl font-bold text-xs text-forest-900 bg-white hover:bg-slate-50 border border-slate-300 transition shadow-sm">
+              Partner with us
+            </a>
+          </div>
+        </div>
+
+        <!-- SwasthVriksh Official Logo Card -->
+        <div class="lg:col-span-4 flex justify-center lg:justify-end">
+          <div class="bg-white/95 p-6 rounded-3xl border border-slate-200 shadow-lg max-w-xs w-full text-center">
+            <img src="assets/images/swasthvriksh-logo.jpg" alt="SwasthVriksh Clinic & Diagnostic Centre Logo" class="w-44 h-auto mx-auto object-contain rounded-xl">
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <div class="text-xl font-extrabold text-earth-dark">100 Clinics Goal</div>
+              <div class="text-[11px] font-semibold text-earth-gold uppercase tracking-wider mt-0.5">
+                Powered by A3 RMT
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why SwasthVriksh (5 Pillars + Goal) -->
+      <div class="mt-12 pt-8 border-t border-earth-gold/25">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div class="text-xs font-bold uppercase tracking-wider text-forest-900">Why SwasthVriksh</div>
+          <div class="text-xs font-bold text-earth-dark bg-white/90 px-3 py-1 rounded-full border border-earth-gold/40">
+            Our goal: 100 SwasthVriksh clinics, beginning with pilot locations.
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div class="p-4 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <div class="w-8 h-8 mb-2 rounded-lg bg-earth-sage/35 text-earth-dark flex items-center justify-center">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+            </div>
+            <span class="text-xs font-bold text-brandTeal-700 block">Near you</span>
+            <span class="text-xs text-slate-600 mt-1 block">A clinic in your community, with visits to your home.</span>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <div class="w-8 h-8 mb-2 rounded-lg bg-earth-sage/35 text-earth-dark flex items-center justify-center">
+              <i data-lucide="zap" class="w-4 h-4"></i>
+            </div>
+            <span class="text-xs font-bold text-brandTeal-700 block">Quick</span>
+            <span class="text-xs text-slate-600 mt-1 block">Several key tests, including ECG, blood pressure, oxygen level and blood sugar, in about 10 minutes.</span>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <div class="w-8 h-8 mb-2 rounded-lg bg-earth-sage/35 text-earth-dark flex items-center justify-center">
+              <i data-lucide="video" class="w-4 h-4"></i>
+            </div>
+            <span class="text-xs font-bold text-brandTeal-700 block">Connected</span>
+            <span class="text-xs text-slate-600 mt-1 block">Your readings reach a doctor online, without a long journey.</span>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <div class="w-8 h-8 mb-2 rounded-lg bg-earth-sage/35 text-earth-dark flex items-center justify-center">
+              <i data-lucide="file-lock-2" class="w-4 h-4"></i>
+            </div>
+            <span class="text-xs font-bold text-brandTeal-700 block">Recorded</span>
+            <span class="text-xs text-slate-600 mt-1 block">Your health history stays in one secure digital record.</span>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <div class="w-8 h-8 mb-2 rounded-lg bg-earth-sage/35 text-earth-dark flex items-center justify-center">
+              <i data-lucide="wifi-off" class="w-4 h-4"></i>
+            </div>
+            <span class="text-xs font-bold text-brandTeal-700 block">Built for villages</span>
+            <span class="text-xs text-slate-600 mt-1 block">Works on weak networks and can record data offline.</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Us & Technology Partner -->
+  <section id="about" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+        
+        <!-- About Us -->
+        <div class="lg:col-span-6 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-700 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">About Us</span>
+            <h2 class="text-3xl font-extrabold text-forest-900 mt-3 leading-tight">
+              Dependable primary healthcare at the first mile
+            </h2>
+            <p class="mt-4 text-sm sm:text-base text-slate-700 leading-relaxed">
+              Kalpavriksh Sustainable Development Foundation works to bring dependable primary healthcare to rural and underserved families. Too many people travel far, lose a day's wage or wait until an illness becomes serious. SwasthVriksh brings screening, testing and medical advice to the first mile of their need.
+            </p>
+          </div>
+          <div class="mt-6 p-4 rounded-2xl bg-earth-sage/30 border border-earth-gold/35 text-xs sm:text-sm text-earth-dark">
+            <strong>Our mission:</strong> early detection, timely advice and regular follow-up for every family we serve.
+          </div>
+        </div>
+
+        <!-- Our Technology Partner -->
+        <div class="lg:col-span-6 bg-earth-dark text-white rounded-3xl p-8 border border-earth-moss shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-11 h-11 rounded-xl bg-earth-sage/20 text-earth-sage flex items-center justify-center border border-earth-gold/30 shrink-0">
+                <i data-lucide="cpu" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-earth-gold">Our Technology Partner</span>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-white">A3 Remote Monitoring Technologies Pvt. Ltd. (A3 RMT)</h2>
+              </div>
+            </div>
+            <p class="text-sm text-slate-200 leading-relaxed">
+              A3 Remote Monitoring Technologies Pvt. Ltd. (A3 RMT), Mumbai, was incorporated in 2008. It provides the health monitoring platform, portable devices, training and technical support. A3 RMT holds a granted patent and reports serving over 12 lakh patients across more than 1,500 locations.
+            </p>
+          </div>
+
+          <div class="mt-6 grid grid-cols-3 gap-3 pt-5 border-t border-earth-moss">
+            <div class="p-3 rounded-xl bg-earth-moss/75 text-center">
+              <div class="text-lg font-extrabold text-earth-sage">2008</div>
+              <div class="text-[10px] text-slate-300">Incorporated (Mumbai)</div>
+            </div>
+            <div class="p-3 rounded-xl bg-earth-moss/75 text-center">
+              <div class="text-lg font-extrabold text-earth-sage">12 Lakh+</div>
+              <div class="text-[10px] text-slate-300">Patients Served</div>
+            </div>
+            <div class="p-3 rounded-xl bg-earth-moss/75 text-center">
+              <div class="text-lg font-extrabold text-earth-sage">1,500+</div>
+              <div class="text-[10px] text-slate-300">Locations Covered</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Our Clinic Facilities -->
+  <section id="facilities" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-brandBlue-700 bg-brandBlue-50 px-3 py-1 rounded-full border border-brandBlue-200">Portable Health Kit</span>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-3">Our clinic facilities</h2>
+        <p class="text-earth-moss text-sm mt-2">Each clinic is built around a portable health monitoring system that fits in a backpack and connects to online doctors.</p>
+      </div>
+
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden mb-6">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-forest-900 text-white text-xs uppercase tracking-wider">
+                <th class="py-4 px-6 font-bold w-1/3">Facility</th>
+                <th class="py-4 px-6 font-bold">What it checks or does</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-xs sm:text-sm">
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Vital signs station</td><td class="py-3.5 px-6 text-slate-600">Blood pressure, pulse, oxygen level (SpO2), temperature, breathing rate</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Body measurements</td><td class="py-3.5 px-6 text-slate-600">Weight, height, BMI, body composition</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Heart monitoring</td><td class="py-3.5 px-6 text-slate-600">3-lead and 12-lead ECG, ST map and heart rate variability analysis</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Blood sugar</td><td class="py-3.5 px-6 text-slate-600">Glucose and HbA1c</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Blood tests</td><td class="py-3.5 px-6 text-slate-600">Lipid profile, haemoglobin, uric acid, creatinine</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Laboratory analysers</td><td class="py-3.5 px-6 text-slate-600">Complete blood count and biochemistry</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Urine analysis</td><td class="py-3.5 px-6 text-slate-600">10-parameter test</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Rapid tests</td><td class="py-3.5 px-6 text-slate-600">Malaria, dengue, typhoid, HIV, hepatitis, pregnancy</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Digital stethoscope</td><td class="py-3.5 px-6 text-slate-600">Heart and lung sounds</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Eye checks</td><td class="py-3.5 px-6 text-slate-600">Visual acuity, fundus imaging</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Skin and dental imaging</td><td class="py-3.5 px-6 text-slate-600">Images shared with a doctor</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">ENT</td><td class="py-3.5 px-6 text-slate-600">Video otoscope, hearing test</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Mother and baby</td><td class="py-3.5 px-6 text-slate-600">Fetal Doppler, CTG, growth monitoring</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Critical care monitoring</td><td class="py-3.5 px-6 text-slate-600">Patient monitor with ECG and vitals, tele-ICU style support</td></tr>
+              <tr class="hover:bg-earth-sage/20 transition"><td class="py-3.5 px-6 font-bold text-forest-900">Video consultation</td><td class="py-3.5 px-6 text-slate-600">Built into the system</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="p-4 rounded-2xl bg-white border border-earth-gold/40 text-xs sm:text-sm text-earth-dark text-center">
+        <strong>Advanced modules at selected centres:</strong> digital chest X-ray and portable ultrasound.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services at the Clinic & Care at Your Doorstep -->
+  <section id="services" class="py-20 bg-[#EAE7BE] border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-16">
+        
+        <!-- Services at the clinic -->
+        <div class="lg:col-span-6 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandBlue-700 bg-brandBlue-50 px-3 py-1 rounded-full border border-brandBlue-200">Clinical Services</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-forest-900 mt-3 mb-5">Services at the clinic</h2>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700">
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Health check-ups:</strong> routine screening for adults and families.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Heart care:</strong> screening for high blood pressure and ECG abnormalities, with doctor review for heart failure and poor blood supply.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Diabetes care:</strong> sugar testing, HbA1c and regular follow-up.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Kidney and liver checks:</strong> testing and doctor advice.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Fever and infections:</strong> testing for malaria, dengue, typhoid and others.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Skin, ENT, hearing and dental:</strong> screening with images reviewed by a doctor.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Elderly and long-term care:</strong> monitoring for chronic conditions.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Emergency support:</strong> first readings shared quickly with a doctor, and referral.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Online doctor consultation:</strong> general and specialist advice based on your reports.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Medicines and lab tests:</strong> linkage with pharmacies and diagnostic laboratories.</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-earth-moss shrink-0 mt-0.5"></i><span><strong>Your records:</strong> reports available through a secure patient portal.</span></li>
+          </ul>
+        </div>
+
+        <!-- Care at your doorstep -->
+        <div id="doorstep" class="lg:col-span-6 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-700 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Community Outreach</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-forest-900 mt-3">Care at your doorstep</h2>
+          <p class="text-sm text-slate-600 mt-2 mb-5">If you cannot come to the clinic, our <strong>Swasth Prahari</strong> health champions bring the clinic to you.</p>
+
+          <div class="overflow-x-auto rounded-2xl border border-slate-200 mb-5">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-earth-moss text-white text-xs uppercase tracking-wider">
+                  <th class="py-3 px-4 font-bold">Service</th>
+                  <th class="py-3 px-4 font-bold">Who it is for</th>
+                  <th class="py-3 px-4 font-bold">What happens</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-xs">
+                <tr><td class="py-3 px-4 font-bold text-forest-900">Home visits</td><td class="py-3 px-4 text-slate-600">Elderly, bedridden and chronic patients</td><td class="py-3 px-4 text-slate-600">Tests at home, doctor consultation online</td></tr>
+                <tr><td class="py-3 px-4 font-bold text-forest-900">Village health camps</td><td class="py-3 px-4 text-slate-600">Whole communities</td><td class="py-3 px-4 text-slate-600">Group screening and referral</td></tr>
+                <tr><td class="py-3 px-4 font-bold text-forest-900">Mobile medical unit</td><td class="py-3 px-4 text-slate-600">Remote hamlets</td><td class="py-3 px-4 text-slate-600">Scheduled visits with portable equipment</td></tr>
+                <tr><td class="py-3 px-4 font-bold text-forest-900">Community health worker support</td><td class="py-3 px-4 text-slate-600">Mothers, children and families</td><td class="py-3 px-4 text-slate-600">Assisted checks and follow-up with ASHA and ANM workers</td></tr>
+                <tr><td class="py-3 px-4 font-bold text-forest-900">Workplace and institution camps</td><td class="py-3 px-4 text-slate-600">Companies, schools, cooperatives</td><td class="py-3 px-4 text-slate-600">Screening with summary reports</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <a href="#contact" class="px-5 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-bold text-center transition">
+              Request a home visit or camp
+            </a>
+          </div>
+
+          <div class="mt-4 p-4 rounded-xl bg-red-50 border border-red-200 text-xs font-semibold text-red-900 italic">
+            In an emergency, call 108 or go to the nearest hospital. Do not wait for a home visit or online consultation.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- How your visit works + Your privacy -->
+      <div id="visit-process" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-8 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-700 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">6-Step Flow</span>
+          <h2 class="text-2xl font-extrabold text-forest-900 mt-3 mb-6">How your visit works</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+              <span class="w-7 h-7 rounded-full bg-earth-dark text-white font-bold text-xs flex items-center justify-center shrink-0">1</span>
+              <span class="text-xs sm:text-sm text-slate-700">Register at the clinic or request a home visit.</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+              <span class="w-7 h-7 rounded-full bg-earth-dark text-white font-bold text-xs flex items-center justify-center shrink-0">2</span>
+              <span class="text-xs sm:text-sm text-slate-700">Our trained operator records your history and takes your tests.</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+              <span class="w-7 h-7 rounded-full bg-earth-dark text-white font-bold text-xs flex items-center justify-center shrink-0">3</span>
+              <span class="text-xs sm:text-sm text-slate-700">Your readings go securely to a doctor.</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+              <span class="w-7 h-7 rounded-full bg-earth-dark text-white font-bold text-xs flex items-center justify-center shrink-0">4</span>
+              <span class="text-xs sm:text-sm text-slate-700">You consult the doctor by video and receive advice.</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+              <span class="w-7 h-7 rounded-full bg-earth-dark text-white font-bold text-xs flex items-center justify-center shrink-0">5</span>
+              <span class="text-xs sm:text-sm text-slate-700">We help with medicines, further tests or hospital referral.</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+              <span class="w-7 h-7 rounded-full bg-earth-dark text-white font-bold text-xs flex items-center justify-center shrink-0">6</span>
+              <span class="text-xs sm:text-sm text-slate-700">We follow up and keep your record updated.</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="privacy" class="lg:col-span-4 bg-earth-dark text-white rounded-3xl p-8 border border-earth-moss shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-earth-sage/20 text-earth-gold flex items-center justify-center mb-4">
+            <i data-lucide="lock" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-xl font-extrabold text-earth-sage mb-3">Your privacy</h3>
+          <p class="text-sm text-slate-200 leading-relaxed">
+            Health data travels in encrypted form, is stored on cloud servers within India and opens only with login credentials.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Partner With Us, FAQs & Contact -->
+  <section id="partner" class="py-20 bg-earth-sage border-b border-earth-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left: Partner With Us + FAQs -->
+        <div class="lg:col-span-6 space-y-8">
+          <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+            <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-700 bg-brandTeal-50 px-3 py-1 rounded-full border border-brandTeal-200">Collaboration</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-forest-900 mt-3">Partner with us</h2>
+            <ul class="mt-5 space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                <i data-lucide="building-2" class="w-4 h-4 text-brandOchre-600 shrink-0 mt-0.5"></i>
+                <span><strong>CSR funders and donors:</strong> support a clinic, a village cluster or a screening drive.</span>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                <i data-lucide="landmark" class="w-4 h-4 text-brandTeal-600 shrink-0 mt-0.5"></i>
+                <span><strong>Government departments:</strong> work with us on last-mile screening and follow-up, with programme dashboards.</span>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                <i data-lucide="stethoscope" class="w-4 h-4 text-brandBlue-600 shrink-0 mt-0.5"></i>
+                <span><strong>Hospitals, doctors and specialists:</strong> join our consultation and referral network.</span>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                <i data-lucide="handshake" class="w-4 h-4 text-brandRust-600 shrink-0 mt-0.5"></i>
+                <span><strong>Corporates, insurers and NGOs:</strong> offer health services to your communities.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div id="faqs" class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+            <h3 class="text-xl font-extrabold text-forest-900 mb-5">Frequently asked questions</h3>
+            <div class="space-y-4">
+              <div class="pb-3 border-b border-slate-100">
+                <h4 class="font-bold text-sm text-forest-900">Do I need a smartphone?</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">No. The clinic team handles the technology for you.</p>
+              </div>
+              <div class="pb-3 border-b border-slate-100">
+                <h4 class="font-bold text-sm text-forest-900">Will I meet a doctor?</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">You consult a doctor online. You are referred when an in-person visit is needed.</p>
+              </div>
+              <div class="pb-3 border-b border-slate-100">
+                <h4 class="font-bold text-sm text-forest-900">Does it work where the network is poor?</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">Readings can be recorded offline and sent when the network allows. Live video needs a working connection.</p>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-forest-900">Can I see my reports?</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">Yes, through your patient login.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Us -->
+        <div id="contact" class="lg:col-span-6">
+          <div class="bg-forest-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-brandOchre-400">Contact Us</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">Kalpavriksh Sustainable Development Foundation</h2>
+            
+            <div class="mt-4 space-y-1.5 text-xs text-slate-300">
+              <div><strong>Email:</strong> business@kalpavrikshfoundation.org · info@kalpavrikshfoundation.org</div>
+              <div><strong>Website:</strong> www.kalpavrikshfoundation.org</div>
+              <div><strong>Phone / WhatsApp:</strong> +91 7873 11 2221</div>
+            </div>
+
+            <form class="partnership-form mt-6 space-y-4 bg-white text-slate-800 p-6 rounded-2xl">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Name *</label>
+                <input type="text" name="name" required placeholder="Your full name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Mobile *</label>
+                <input type="tel" name="phone" required placeholder="+91 98765 43210" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Village, block or district *</label>
+                <input type="text" name="location" required placeholder="Enter village, block or district" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">I want to *</label>
+                <select name="vertical" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+                  <option value="SwasthVriksh Diagnostic - Find a clinic">Find a clinic</option>
+                  <option value="SwasthVriksh Diagnostic - Book a home visit or camp">Book a home visit or camp</option>
+                  <option value="SwasthVriksh Diagnostic - CSR / Government Partnership">Partner with us (CSR / Government / Hospital)</option>
+                </select>
+              </div>
+
+              <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer pt-1">
+                <input type="checkbox" required class="mt-0.5 rounded border-slate-300 text-forest-900 focus:ring-forest-900">
+                <span>I consent to be contacted by SwasthVriksh / Kalpavriksh Sustainable Development Foundation regarding my request.</span>
+              </label>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                <button type="submit" data-type="email" class="py-3 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition shadow-sm flex items-center justify-center gap-2">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>Submit via Email</span>
+                </button>
+                <button type="submit" data-type="whatsapp" class="py-3 rounded-xl font-bold text-xs text-green-700 bg-green-50 hover:bg-green-100 border border-green-200 transition flex items-center justify-center gap-2">
+                  <i data-lucide="message-circle" class="w-4 h-4 text-green-600"></i>
+                  <span>Send on WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="mt-12 p-6 rounded-2xl bg-white border border-slate-200 text-center max-w-4xl mx-auto">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Clinical Notice</div>
+        <p class="text-xs text-slate-600 leading-relaxed italic">
+          SwasthVriksh screening supports, and does not replace, diagnosis and treatment by a qualified doctor. Service availability varies by centre.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="bg-earth-dark text-earth-sage/90 py-10 border-t border-earth-moss">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div>
+        <strong>SwasthVriksh Clinic &amp; Diagnostic Centre (Powered by A3 RMT)</strong> · Care at Your Doorstep.
+        <div class="text-slate-400 mt-0.5">An initiative of Kalpavriksh Sustainable Development Foundation.</div>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="index.html" class="hover:text-white">Kalpavriksh Home</a>
+        <a href="swasthvriksh.html" class="hover:text-white">SwasthVriksh Clinic</a>
+        <a href="mobilab-diagnostic.html" class="hover:text-white">Mobilab Diagnostics</a>
+        <a href="waste.html" class="hover:text-white">Waste</a>
+        <a href="wash.html" class="hover:text-white">WASH</a>
+        <a href="sustainable-livelihood-centres.html" class="hover:text-white">Livelihood Centres</a>
+        <a href="yarnabhusan.html" class="hover:text-white">YarnAbhusan</a>
+        <a href="farmade.html" class="hover:text-white">FarMade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable Partner Modal Dialog -->
+  <div id="partner-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-100 relative">
+      <button class="close-partner-modal absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700 rounded-lg hover:bg-slate-100">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="flex items-center gap-2 mb-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-brandTeal-500"></span>
+        <span class="text-xs font-bold uppercase tracking-wider text-brandTeal-700">SwasthVriksh Partnership Desk</span>
+      </div>
+      <h3 class="text-xl font-bold text-forest-900">Partner with SwasthVriksh</h3>
+      <p class="text-xs text-slate-500 mt-1">Support a clinic, village cluster or screening drive powered by A3 RMT.</p>
+
+      <form class="partnership-form mt-5 space-y-3.5">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
+          <input type="text" name="name" required placeholder="Full Name" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Organisation</label>
+          <input type="text" name="organization" placeholder="CSR / Government / Hospital / NGO" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Email *</label>
+            <input type="email" name="email" required placeholder="email@domain.com" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Phone</label>
+            <input type="tel" name="phone" placeholder="+91 98765 43210" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Partnership Track</label>
+          <select name="vertical" class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none">
+            <option value="SwasthVriksh A3 RMT - CSR Funders & Donors">CSR Funders &amp; Donors</option>
+            <option value="SwasthVriksh A3 RMT - Government Department">Government Department</option>
+            <option value="SwasthVriksh A3 RMT - Hospital / Doctor / Specialist">Hospital / Doctor / Specialist</option>
+            <option value="SwasthVriksh A3 RMT - Corporate / Insurer / NGO">Corporate / Insurer / NGO</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Brief Description</label>
+          <textarea name="message" rows="3" placeholder="Target village cluster or screening drive..." class="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-forest-900 focus:outline-none"></textarea>
+        </div>
+
+        <div class="pt-2 flex gap-3">
+          <button type="submit" data-type="email" class="flex-1 py-2.5 rounded-xl font-bold text-xs text-white bg-forest-900 hover:bg-forest-800 transition">
+            Send via Email
+          </button>
+          <button type="submit" data-type="whatsapp" class="flex-1 py-2.5 rounded-xl font-bold text-xs text-green-700 bg-green-50 hover:bg-green-100 border border-green-200 transition">
+            Send on WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
